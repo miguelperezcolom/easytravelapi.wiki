@@ -1,4 +1,5 @@
 - [Home](home)
+- [Conventions](conventions)
 - Services
   - [Commons](commons)
   - [Hotel](hotel)
