@@ -6,7 +6,7 @@ Dates are always in the service locale, and they are of type int.
 
 The format is YYYYMMDD, so 20180131 means 2018, January 1st.
 
-When we need to inform GMT times (e.g. to inform cancellation costs) we use strings in ISO 8601 standard.
+When we need to include timezone info (e.g. to inform cancellation costs) we use strings in ISO 8601 standard.
 
 The format is YYYYMMDDTHH:mm:ss+hh:mm, so 2017-09-11T17:32:08+02:00 means 2017, September 11th, at 17:32:08 in Spanish time (GMT + 02:00).
 
