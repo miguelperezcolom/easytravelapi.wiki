@@ -1,4 +1,4 @@
-- [Home]()
+- [Home](home)
 - Services
   - [Commons](commons)
   - [Hotel](hotel)
