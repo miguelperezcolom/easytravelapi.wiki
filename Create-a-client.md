@@ -1,6 +1,24 @@
-# About
+#
+Create a client
 
-Here we will see how to create a client to consume easytravelapi services.
+> Aquí explicamos como crear un cliente utilizando swagger y como utilizarlo, por ejemplo con javascript o java
+
+In order to create a client just go to [https://app.swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.2] and choose the option to download the desired client code.
+
+![](/images/swagger_001.png)
 
 
-> Explicar como crear un cliente con swagger
+You can choose among several technologies.
+
+
+Then, just use it.
+
+
+
+{% sample lang="js" %}
+Here is how to print a message to `stdout` using JavaScript.
+
+```js
+console.log('My first method');
+```
+
