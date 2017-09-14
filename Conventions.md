@@ -10,6 +10,8 @@ So, all methods are called by using normal http POST requests and the urls are n
 
 Anyway, we think that the resultant API is a better api in terms os development and operation.
 
+> Añadir ejemplo sencillo
+
 # Dates
 
 Dates are always in the service locale, and they are of type int. 
