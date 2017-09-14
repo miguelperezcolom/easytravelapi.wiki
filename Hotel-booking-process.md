@@ -1,4 +1,4 @@
-# Hotel booking process
+# Overview
 
 The hotel booking process is a 3 steps task.
 
@@ -12,7 +12,7 @@ And this is the sequence diagram for the hotel booking process:
 
 
 
-## Step 1
+# Step 1
 
 First you ask for available hotels by calling the ``/hotel/getavailable`` method. This method will return a list of available hotels according to your request (resort, dates and occupation).
 
@@ -27,7 +27,7 @@ The ``key`` identifies that price (hotel + rooms combination + board basis) and 
 
 Once you have chosen a price and got your key you will go to step 2.
 
-## Step 2
+# Step 2
 
 In step 2 you will get extra info for that price.
 
@@ -36,7 +36,7 @@ Bu calling the ``/hotel/pricedetails`` method and passing the key as parameter y
 
 Now that you know the cancellation costs you can go to step 3 and confirm the booking.
 
-## Step 3
+# Step 3
 
 In order to confirm the booking you will call the ``/hotel/confirm`` method and you will pass the price ``key`` that we got at the availability step and that we have already used to get the extra info and some more parameters like the lead name and client comments for the hotel.
 
