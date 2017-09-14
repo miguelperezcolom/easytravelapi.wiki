@@ -26,3 +26,5 @@ The method `/common/cancel` is used to cancel a booking
 The method `/common/getbooking`is used to get details for a booking.
 
 
+
+> añadir ejemplos de mensajes
