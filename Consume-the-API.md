@@ -72,4 +72,7 @@ And use it
 > Explicar como probarlo utilizando la página de swagger, sopa-ui o curl
 
 
+# Test your client
+
+> explicar que hay una url contra la que probar tus peticiones y respuesta y dar la dirección de test
 
