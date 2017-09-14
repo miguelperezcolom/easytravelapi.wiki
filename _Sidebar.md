@@ -6,5 +6,5 @@
   - [Transfer](Transfer-booking-process)
   - [Activity](Activity-booking-process)
   - [Channel Manager](Channel-manager-operation)
-- [How to serve the API](create-a-server)
+- [How to serve the API](Serve-the-API)
 - [How to consume the API](Consume-the-API)
