@@ -27,3 +27,7 @@ And this is the sequence diagram for the channel manager operation:
 # Confirm bookings
 
 > confirmar o rechazar
+
+
+
+> añadir ejemplos de mensajes
