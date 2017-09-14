@@ -52,7 +52,7 @@ Currently I am working on the 0.0.2 version.
 
 
 
-The specification (the REST version of it) is available at [https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.2](https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.2).
+The specification (the REST version of it) is available at [https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.6]().
 
 
 
