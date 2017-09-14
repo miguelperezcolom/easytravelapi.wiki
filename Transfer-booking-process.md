@@ -1,10 +1,9 @@
-#
-Transfer booking process
+# Overview
 
 The transfer booking process is a 3 steps task.
 
 
-## Step 1
+# Step 1
 
 First you ask for available hotels by calling the ``/transfer/getavailable`` method. This method will return a list of available transfers according to your request (origin and destination, dates and occupation).
 
@@ -15,7 +14,7 @@ The ``key`` identifies that price (transfer type and vehicle) and you will use i
 
 Once you have chosen a price and got your key you will go to step 2.
 
-## Step 2
+# Step 2
 
 In step 2 you will get extra info for that price.
 
@@ -24,7 +23,7 @@ Bu calling the ``/hotel/pricedetails`` method and passing the key as parameter y
 
 Now that you know the cancellation costs you can go to step 3 and confirm the booking.
 
-## Step 3
+# Step 3
 
 In order to confirm the booking you will call the ``/transfer/confirm`` method and you will pass the price ``key`` that we got at the availability step and that we have already used to get the extra info and some more parameters like the lead name and client comments for the hotel.
 
