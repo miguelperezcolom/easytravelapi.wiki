@@ -1,0 +1,75 @@
+# Overview
+
+> Aquí explicamos como crear un cliente utilizando swagger y como utilizarlo, por ejemplo con javascript o java
+
+# 3 options
+
+If you are using java, .net or javascript you can use one of the available sdks.
+
+They are available at the main public repositories (maven, nuget and nodejs).
+
+On the other hand, if you are not developing in java/.net/javascript or if you do not want to use the public artifacts you can create your own client or server by generating the code from swagger.
+
+And finally, as the last option, you can handle the requests and responses by yourself. At the end it is just json over http.
+
+
+## Option 1. Use the public sdks
+
+At the moment there are artifacts availables in the main public repositories for java, .net and javascipt.
+
+You will use one or another depending on which technology you are using.
+
+
+### Java
+
+Just add the maven dependency
+
+```xml
+        <dependency>
+            <groupId>org.easytravelapi</groupId>
+            <artifactId>swagger-java-client</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+```
+
+And use it
+
+```java
+        DefaultApi apiInstance = new DefaultApi();
+
+        apiInstance.getApiClient().setBasePath("http://localhost:8080/easytravelapi/rest");
+
+        BookActivityRQ body = new BookActivityRQ(); // BookActivityRQ |
+        try {
+            BookActivityRS result = apiInstance.bookActivity(body);
+            System.out.println(result);
+        } catch (ApiException e) {
+            System.err.println("Exception when calling DefaultApi#bookActivity");
+            e.printStackTrace();
+        }
+```
+
+### Javascript
+
+> explicar como añadir el sdk utilizando nodejs y como utilizarlo
+
+### .Net
+
+> explicar como añadir el sdk utilizando nuget y como utilizarlo
+
+
+## Option 2. Use swagger to generate the client code
+
+> Explicar como ir a la página de swagger y elegir la opción adecuada para generar y descargarse el código.
+
+> Luego explicar como utilizarlo. Al menos que dentro del código vienen instrucciones de como hacerlo.
+
+
+## Option 3. Handle json over http
+
+> explicar que al final solo es json sobre http/https
+
+> Explicar como probarlo utilizando la página de swagger, sopa-ui o curl
+
+
+
