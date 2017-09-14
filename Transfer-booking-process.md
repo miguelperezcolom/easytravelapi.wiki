@@ -2,6 +2,15 @@
 
 The transfer booking process is a 3 steps task.
 
+This is the use case diagram for the hotel booking process:
+
+![sequence diagram for the hotel booking process](https://github.com/miguelperezcolom/easytravelapi/raw/master/doc/images/usecase001.png)
+
+And this is the sequence diagram for the hotel booking process:
+
+![sequence diagram for the hotel booking process](https://github.com/miguelperezcolom/easytravelapi/raw/master/doc/images/sequence001.png)
+
+
 
 # Step 1
 
