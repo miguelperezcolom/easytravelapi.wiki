@@ -43,3 +43,5 @@ In order to confirm the booking you will call the ``/hotel/confirm`` method and 
 The ``/hotel/confirm`` method will return a booking id.
 
 You will be able to use the booking id to later cancel the booking if needed.
+
+> añadir ejemplos de mensajes
