@@ -12,6 +12,13 @@ Anyway, we think that the resultant API is a better api in terms os development 
 
 > Añadir ejemplo sencillo
 
+# What about SOAP?
+
+> explicar que hay wsdls disponibles (dar urls) pero que no los incentivamos
+> para que el api no sea difusa y centrarnos en el mecanismo más extendido y comprendido actualmente (REST)
+
+> queda bajo su responsabilidad crear el cliente o servidor a partir de los wsdls. No lo enseñamos aquí
+
 # Dates
 
 Dates are always in the service locale, and they are of type int. 
