@@ -1,7 +1,13 @@
-#
-Common tasks
+# Overview
 
 Here we find some general methods that do not fit the other services.
+
+This is the use case diagram for the common tasks:
+
+![sequence diagram for the common tasks](https://github.com/miguelperezcolom/easytravelapi/raw/master/doc/images/usecase005.png)
+
+
+
 
 ## Get world map
 
