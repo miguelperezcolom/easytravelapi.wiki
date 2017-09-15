@@ -1,17 +1,5 @@
 There are some general conventions that you will find across the Easytravelapi specification.
 
-# REST style
-
-We decided to include the authentication info inside the messages.
-
-This is a design decision as from our experience it leads to an easier maintenance and bug debugging.
-
-So, all methods are called by using normal http POST requests and the urls are not strict REST style.
-
-Anyway, we think that the resultant API is a better api in terms os development and operation.
-
-> Añadir ejemplo sencillo
-
 # What about SOAP?
 
 > explicar que hay wsdls disponibles (dar urls) pero que no los incentivamos
