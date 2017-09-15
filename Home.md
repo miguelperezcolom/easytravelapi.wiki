@@ -48,7 +48,7 @@ So, in this situation it seemed it worthed to create a new open specification wi
 
 
 
-Currently I am working on the 0.1.2 version.
+Currently I am working on the 0.1.3 version.
 
 I think it is functionally correct and complete, though I think some slight changes will happen during the next months.
 
@@ -57,7 +57,7 @@ I think it is functionally correct and complete, though I think some slight chan
 # Available resources
 
 
-The specification (the REST version of it) is available at [https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.1.2](https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.1.2).
+The specification (the REST version of it) is available at [https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.1.3](https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.1.3).
 
 
 You can get the yaml file at [http://test.easytravelapi.com/easytravelapi/rest/swagger.yaml](http://test.easytravelapi.com/easytravelapi/rest/swagger.yaml).
