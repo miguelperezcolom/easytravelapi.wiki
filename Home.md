@@ -52,11 +52,11 @@ Currently I am working on the 0.0.6 version.
 
 
 
-The specification (the REST version of it) is available at [https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.6](https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.6).
+The specification (the REST version of it) is available at [https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.7](https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.7).
 
 
 
-There will be a working test url at [http://test.easytravelapi.org/rest](http://test.easytravelapi.org/rest) so you can play and test by yourself how it works.
+There will be a working test url at [http://test.easytravelapi.com](http://test.easytravelapi.com) so you can play and test by yourself how it works.
 
 
 
