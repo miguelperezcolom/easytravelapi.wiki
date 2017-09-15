@@ -29,4 +29,7 @@ The method `/common/getbookings`is used to get a list of bookings.
 
 
 
+
+
+
 > añadir ejemplos de mensajes
