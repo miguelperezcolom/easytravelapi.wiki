@@ -1,5 +1,6 @@
 - [Home](home)
 - [Conventions](conventions)
+- [Authentication](authentication)
 - Services
   - [Commons](Common-tasks)
   - [Hotel](Hotel-booking-process)
