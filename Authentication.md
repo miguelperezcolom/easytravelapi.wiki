@@ -5,7 +5,7 @@ Authentication is worth a separate chapter in our manual.
 It has been hard to find the best solution to leverage security and easy of use but, thanks to my friend Esteve Lladó, I think we have found a nice and convenient solution.
 
 
-# Authentication token
+# The authentication token
 
 The solution is to use an authentication token.
 
