@@ -40,5 +40,6 @@ The ``/transfer/confirm`` method will return a booking id.
 
 You will be able to use the booking id to later cancel the booking if needed.
 
+***
 
 > añadir ejemplos de mensajes
