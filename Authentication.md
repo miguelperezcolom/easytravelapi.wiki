@@ -2,7 +2,7 @@
 
 Authentication is worth a separate chapter in our manual.
 
-It has been hard to find the best solution to leverage security and easy of use.
+It has been hard to find the best solution to leverage security and easy of use but, thanks to my friend Esteve Llado, I think we have found a nice and convenient solution.
 
 
 # Authentication token
