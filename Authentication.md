@@ -9,7 +9,7 @@ It has been hard to find the best solution to leverage security and easy of use.
 
 The solution is to use an authentication token.
 
-It travel inside the url of every request. No http basic authentication is needed.
+It travels inside the url of every request. No http basic authentication is needed.
 
 So, the authentication token is present in every url like below
 
@@ -19,9 +19,13 @@ The authentication token must first be provided by your patner.
 
 Later, as often as you want, you can renew the authentication token by calling the `/{authtoken}/commons/newtoken` method.
 
-This way you can use always the same token or you can change it as often as you need.
+This way you can use always the same token or you can change it as often as you need. It is up to you to decide how often you need to change the token.
+
+When you change the token the old one will remain active for at least 1 hour so you will be able to manage both tokens (the old one and the new one) during some time. This way you have enough time to propagate the change among your servers without getting annoying unauthorized access errors.
 
 I think this will be enough to keep your calls secure.
+
+
 
 
 
