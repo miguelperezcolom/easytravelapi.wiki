@@ -48,16 +48,22 @@ So, in this situation it seemed it worthed to create a new open specification wi
 
 
 
-Currently I am working on the 0.0.6 version.
+Currently I am working on the 0.0.7 version.
 
+
+# Available resources
 
 
 The specification (the REST version of it) is available at [https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.7](https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.7).
 
 
+You can also get the wadl at [http://test.easytravelapi.com/easytravelapi/rest/application.wadl](http://test.easytravelapi.com/easytravelapi/rest/application.wadl).
 
-There will be a working test url at [http://test.easytravelapi.com](http://test.easytravelapi.com) so you can play and test by yourself how it works.
 
+There is be a working test url at [http://test.easytravelapi.com](http://test.easytravelapi.com) so you can play and test by yourself how it works.
+
+
+I will soon publish the wsdls, if you prefer to work with SOAP.
 
 
 # Available services
