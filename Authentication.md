@@ -25,6 +25,9 @@ When you change the token the old one will remain active for at least 1 hour so 
 
 I think this will be enough to keep your calls secure.
 
+> Please note that the provider can validate the customer ips to protect the access to the `/{authtoken}/commons/newtoken` method.
+> Or to the whole api ;)
+
 
 Esteve suggested to use https://jwt.io/ to generate the tokens (if you are serving the api). I think it is a very good solution.
 
