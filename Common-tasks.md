@@ -11,19 +11,21 @@ This is the use case diagram for the common tasks:
 
 ## Get world map
 
-The method `/common/getworld`returns our geographical structure.
+The method `/common/getportfolio`returns our geographical structure.
 
-It is structured as `country --> state --> city --> hotels`, though it is not literal. Understand it just like a 3 level hierarchy.
+It is structured as `country --> state --> city --> resources`, though it is not literal. It is just a 3 level hierarchy.
+
+Resources can be hotels, transfer points, car rental offices, ....
 
 
 ## Cancel a booking
 
-The method `/common/cancel` is used to cancel a booking
+The method `/common/cancelbooking` is used to cancel a booking
 
 
-## Get booking details
+## Get bookings
 
-The method `/common/getbooking`is used to get details for a booking.
+The method `/common/getbookings`is used to get a list of bookings.
 
 
 
