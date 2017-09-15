@@ -48,7 +48,7 @@ So, in this situation it seemed it worthed to create a new open specification wi
 
 
 
-Currently I am working on the 0.0.9 version.
+Currently I am working on the 0.1.2 version.
 
 I think it is functionally correct and complete, though I think some slight changes will happen during the next months.
 
