@@ -37,7 +37,7 @@ And use it
 ```java
         DefaultApi apiInstance = new DefaultApi();
 
-        apiInstance.getApiClient().setBasePath("http://localhost:8080/easytravelapi/rest");
+        apiInstance.getApiClient().setBasePath("http://test.easytravelapi.com/easytravelapi/rest");
 
         BookActivityRQ body = new BookActivityRQ(); // BookActivityRQ |
         try {
