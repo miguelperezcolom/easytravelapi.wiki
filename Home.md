@@ -62,6 +62,8 @@ You can also get the wadl at [http://test.easytravelapi.com/easytravelapi/rest/a
 
 There is be a working test url at [http://test.easytravelapi.com](http://test.easytravelapi.com) so you can play and test by yourself how it works.
 
+Also some demo websites are available at http://demo.easytravelapi.com/. They will be useful if you aim to build a server implementing the easy travel api.
+
 
 I will soon publish the wsdls, if you prefer to work with SOAP.
 
