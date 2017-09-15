@@ -39,6 +39,6 @@ Please refer to your partner to guess if bookings automatically become confirmed
 
 Use it to confirm or reject the bookings, if your partner asks to.
 
-
+***
 
 > añadir ejemplos de mensajes
