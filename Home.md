@@ -48,7 +48,7 @@ So, in this situation it seemed it worthed to create a new open specification wi
 
 
 
-Currently I am working on the 0.0.7 version.
+Currently I am working on the 0.0.9 version.
 
 I think it is functionally correct and complete, though I think some slight changes will happen during the next months.
 
@@ -57,8 +57,10 @@ I think it is functionally correct and complete, though I think some slight chan
 # Available resources
 
 
-The specification (the REST version of it) is available at [https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.7](https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.7).
+The specification (the REST version of it) is available at [https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.9](https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.0.9).
 
+
+You can get the yaml file at [http://test.easytravelapi.com/easytravelapi/rest/swagger.yaml](http://test.easytravelapi.com/easytravelapi/rest/swagger.yaml).
 
 You can also get the wadl at [http://test.easytravelapi.com/easytravelapi/rest/application.wadl](http://test.easytravelapi.com/easytravelapi/rest/application.wadl).
 
@@ -94,6 +96,16 @@ At the moment you will find services for the following services:
 Later I will add more services.
 
 
+# Test the API
+
+There is a public mock of the specification at [http://test.easytravelapi.com](http://test.easytravelapi.com).
+
+You can use this mock to play with the specification using Postman, Soap-ui, curl or whatever method you like more.
+
+Remember you can also test the specification at swagger's page.
+
+
+I have already given urls of the wadl and yaml files if you want to import them in tools like soap-ui or postman.
 
 
 # Ownership
