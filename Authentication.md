@@ -2,7 +2,7 @@
 
 Authentication is worth a separate chapter in our manual.
 
-It has been hard to find the best solution to leverage security and easy of use but, thanks to my friend Esteve Llado, I think we have found a nice and convenient solution.
+It has been hard to find the best solution to leverage security and easy of use but, thanks to my friend Esteve Lladó, I think we have found a nice and convenient solution.
 
 
 # Authentication token
@@ -24,6 +24,9 @@ This way you can use always the same token or you can change it as often as you 
 When you change the token the old one will remain active for at least 1 hour so you will be able to manage both tokens (the old one and the new one) during some time. This way you have enough time to propagate the change among your servers without getting annoying unauthorized access errors.
 
 I think this will be enough to keep your calls secure.
+
+
+Esteve suggested to use https://jwt.io/ to generate the tokens (if you are serving the api). I think it is a very good solution.
 
 
 
