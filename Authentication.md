@@ -13,7 +13,7 @@ It travels inside the url of every request. No http basic authentication is need
 
 So, the authentication token is present in every url like below
 
-http\://test.easytravelapi.com/easytravelapi/rest/**HERE_THE_AUTHENTICATION_TOKEN**/channel/granted
+http\://test.easytravelapi.com/rest/**HERE_THE_AUTHENTICATION_TOKEN**/channel/granted
 
 The authentication token must first be provided by your patner.
 
