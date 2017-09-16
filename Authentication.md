@@ -11,9 +11,10 @@ The solution is to use an authentication token.
 
 It travels inside the url of every request. No http basic authentication is needed.
 
-So, the authentication token is present in every url like below
+So, the authentication token is present in every url like below:
 
 http\://test.easytravelapi.com/rest/**HERE_THE_AUTHENTICATION_TOKEN**/channel/granted
+
 
 The authentication token must first be provided by your patner.
 
