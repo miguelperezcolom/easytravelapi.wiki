@@ -60,9 +60,9 @@ I think it is functionally correct and complete, though I think some slight chan
 The specification (the REST version of it) is available at [https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.1.5](https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.1.5).
 
 
-You can get the yaml file at [http://test.easytravelapi.com/easytravelapi/rest/swagger.yaml](http://test.easytravelapi.com/easytravelapi/rest/swagger.yaml).
+You can get the yaml file at [http://test.easytravelapi.com/rest/swagger.yaml](http://test.easytravelapi.com/rest/swagger.yaml).
 
-You can also get the wadl at [http://test.easytravelapi.com/easytravelapi/rest/application.wadl](http://test.easytravelapi.com/easytravelapi/rest/application.wadl).
+You can also get the wadl at [http://test.easytravelapi.com/rest/application.wadl](http://test.easytravelapi.com/rest/application.wadl).
 
 
 There is be a working test url at [http://test.easytravelapi.com](http://test.easytravelapi.com) so you can play and test by yourself how it works.
