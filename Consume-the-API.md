@@ -54,7 +54,35 @@ And use it
 
 ### Javascript
 
-> explicar como añadir el sdk utilizando nodejs y como utilizarlo
+You can install the sdk with npm
+
+```
+npm install easytravelapi --save
+```
+
+And use it:
+
+```javascript
+var EasyTravelApi = require('easytravelapi');
+
+var api = new EasyTravelApi.DefaultApi()
+
+var authtoken = "authtoken_example"; // {String} Auth token provided by your partner, and possibly renewed by using the /commons/newtoken method
+
+var opts = { 
+  'body': new EasyTravelApi.BookActivityRQ() // {BookActivityRQ} 
+};
+
+var callback = function(error, data, response) {
+  if (error) {
+    console.error(error);
+  } else {
+    console.log('API called successfully. Returned data: ' + data);
+  }
+};
+api.bookActivity(authtoken, opts, callback);
+
+```
 
 ### .Net
 
