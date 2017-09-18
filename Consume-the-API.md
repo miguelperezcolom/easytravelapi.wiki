@@ -97,10 +97,11 @@ api.bookActivity(authtoken, opts, callback);
 
 ## Option 2. Use swagger to generate the client code
 
-> Explicar como ir a la página de swagger y elegir la opción adecuada para generar y descargarse el código.
+You can visit https://app.swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.1.9 and generate the client code.
 
-> Luego explicar como utilizarlo. Al menos que dentro del código vienen instrucciones de como hacerlo.
+You can choose among a lot of technologies.
 
+You will download a zip containing you client side code and instructions about how to use it.
 
 ## Option 3. Handle json over http
 
