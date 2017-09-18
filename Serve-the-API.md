@@ -10,6 +10,8 @@ The resultant zip contains the code and instructions explaining how to use it.
 
 Then you only have to fill the methods with you own logic.
 
+# Test your server
+
 You can use swagger or any other tool (soap-ui, postman or even just type the url in your browser when they are GET methods) to test you server.
 
 There is also a demo website that you can use to test your server. Just go to http://demo.easytravelapi.com/ , choose one of the available demos and enter your base url.
