@@ -16,7 +16,7 @@ So, the authentication token is present in every url like below:
 http\://test.easytravelapi.com/rest/**HERE_THE_AUTHENTICATION_TOKEN**/channel/granted
 
 
-The authentication token must first be provided by your patner.
+The authentication token must first be provided by your partner.
 
 Later, as often as you want, you can renew the authentication token by calling the `/{authtoken}/commons/newtoken` method.
 
