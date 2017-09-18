@@ -39,10 +39,11 @@ And use it
 
         apiInstance.getApiClient().setBasePath("http://test.easytravelapi.com/easytravelapi/rest");
 
-        BookActivityRQ body = new BookActivityRQ(); // BookActivityRQ |
+        String authtoken = "kfivurefy89rewqpwerhw";
+        String key = "wiufhewdfbwe9f7dwheuf298323923";
         try {
-            BookActivityRS result = apiInstance.bookActivity(body);
-            System.out.println(result);
+            GetTransferPriceDetailsRS response = api.getTransferPriceDetails(authtoken, key);
+            System.out.println(response);
         } catch (ApiException e) {
             System.err.println("Exception when calling DefaultApi#bookActivity");
             e.printStackTrace();
