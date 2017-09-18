@@ -104,12 +104,15 @@ api.bookActivity(authtoken, opts, callback);
 
 ## Option 3. Handle json over http
 
-> explicar que al final solo es json sobre http/https
+At the end we are just sending and receiving json on http.
 
-> Explicar como probarlo utilizando la página de swagger, sopa-ui o curl
+You are always able to guess the urls and json messages at the swagger page (or soap-ui or postman) of the api and ask for the urls by yourself.
+
 
 
 # Test your client
 
-> explicar que hay una url contra la que probar tus peticiones y respuesta y dar la dirección de test
+There is a mock server which you can use to test your client code.
+
+The base url for this service is http://test.easytravelapi.com/rest
 
