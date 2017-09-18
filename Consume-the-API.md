@@ -114,5 +114,7 @@ You are always able to guess the urls and json messages at the swagger page (or 
 
 There is a mock server which you can use to test your client code.
 
-Urls for this mock service are like http://test.easytravelapi.com/rest/yourauthtokenhere/channel/granted
+Here you have a sample url for this mock service:
+
+http://test.easytravelapi.com/rest/yourauthtokenhere/channel/granted
 
