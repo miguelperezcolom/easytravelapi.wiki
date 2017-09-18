@@ -27,7 +27,7 @@ Just add the maven dependency
 ```xml
         <dependency>
             <groupId>org.easytravelapi</groupId>
-            <artifactId>swagger-java-client</artifactId>
+            <artifactId>easytravelapi-swagger-java-client</artifactId>
             <version>0.1.9</version>
         </dependency>
 ```
