@@ -1,11 +1,17 @@
 # Overview
 
-> Aquí explicamos como crear un cliente utilizando swagger y como utilizarlo, por ejemplo con javascript o java
+So you want to send requests to a server which implements the easy travel api.
+
+There are several options to do it.
+
+We will review them in the following chapters.
+
 
 # 3 options
 
-If you are using java, .net or javascript you can use one of the available sdks.
+I think the best option would be to use one of the publicly available sdks.
 
+They are available for java, javascript and .net at their main repositories: maven, npm and nuget.
 They are available at the main public repositories (maven, nuget and nodejs).
 
 On the other hand, if you are not developing in java/.net/javascript or if you do not want to use the public artifacts you can create your own client or server by generating the code from swagger.
