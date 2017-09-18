@@ -2,10 +2,11 @@ There are some general conventions that you will find across the Easytravelapi s
 
 # What about SOAP?
 
-> explicar que hay wsdls disponibles (dar urls) pero que no los incentivamos
-> para que el api no sea difusa y centrarnos en el mecanismo más extendido y comprendido actualmente (REST)
+We are not delivering wsdls for the easy travel api as soap has been clearly overcome by restful apis.
 
-> queda bajo su responsabilidad crear el cliente o servidor a partir de los wsdls. No lo enseñamos aquí
+As we can generate client and server side code from swagger there seems not to be any reason to maintain a soap web service.
+
+Client sdks are provided for java, javascript and .net in order to easy your development.
 
 # Dates
 
