@@ -250,6 +250,40 @@ Response:
 
 Use it to confirm or reject the bookings, if your partner asks to.
 
-***
 
-> añadir ejemplos de mensajes
+Sample request:
+
+POST http://test.easytravelapi.com/rest/yourauthtoken/channel/confirm
+
+Request body:
+
+```json
+
+{
+  "serviceConfirmations": [
+    {
+      "bookingId": "54564654654",
+      "confirmed": false,
+      "comments": "Hotel closed"
+    },
+    {
+      "bookingId": "545642622",
+      "confirmed": true,
+      "comments": "Confirmed ok"
+    }
+  ]
+}
+
+```
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "Done",
+  "systemTime": "2017-09-19T15:06:55.688"
+}
+
+```
