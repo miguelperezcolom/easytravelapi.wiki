@@ -21,12 +21,172 @@ Use this method to know which hotels and rooms you are allowed to update and to 
 
 You will later use this ids to update the inventory.
 
+Sample request:
+
+GET http://test.easytravelapi.com/rest/yourauthtoken/channel/granted
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "10 hotels found",
+  "systemTime": "2017-09-19T14:58:05.709",
+  "grantedHotels": [
+    {
+      "hotelId": "hot_3420",
+      "hotelName": "Hotel Quonext-0",
+      "roomIds": [
+        {
+          "id": "SUI_2AD_FB",
+          "description": "Suite room occupied by 2 adults in full board"
+        }
+      ]
+    },
+    {
+      "hotelId": "hot_3421",
+      "hotelName": "Hotel Quonext-1",
+      "roomIds": [
+        {
+          "id": "SUI_2AD_FB",
+          "description": "Suite room occupied by 2 adults in full board"
+        }
+      ]
+    },
+    {
+      "hotelId": "hot_3422",
+      "hotelName": "Hotel Quonext-2",
+      "roomIds": [
+        {
+          "id": "SUI_2AD_FB",
+          "description": "Suite room occupied by 2 adults in full board"
+        }
+      ]
+    },
+    {
+      "hotelId": "hot_3423",
+      "hotelName": "Hotel Quonext-3",
+      "roomIds": [
+        {
+          "id": "SUI_2AD_FB",
+          "description": "Suite room occupied by 2 adults in full board"
+        }
+      ]
+    },
+    {
+      "hotelId": "hot_3424",
+      "hotelName": "Hotel Quonext-4",
+      "roomIds": [
+        {
+          "id": "SUI_2AD_FB",
+          "description": "Suite room occupied by 2 adults in full board"
+        }
+      ]
+    },
+    {
+      "hotelId": "hot_3425",
+      "hotelName": "Hotel Quonext-5",
+      "roomIds": [
+        {
+          "id": "SUI_2AD_FB",
+          "description": "Suite room occupied by 2 adults in full board"
+        }
+      ]
+    },
+    {
+      "hotelId": "hot_3426",
+      "hotelName": "Hotel Quonext-6",
+      "roomIds": [
+        {
+          "id": "SUI_2AD_FB",
+          "description": "Suite room occupied by 2 adults in full board"
+        }
+      ]
+    },
+    {
+      "hotelId": "hot_3427",
+      "hotelName": "Hotel Quonext-7",
+      "roomIds": [
+        {
+          "id": "SUI_2AD_FB",
+          "description": "Suite room occupied by 2 adults in full board"
+        }
+      ]
+    },
+    {
+      "hotelId": "hot_3428",
+      "hotelName": "Hotel Quonext-8",
+      "roomIds": [
+        {
+          "id": "SUI_2AD_FB",
+          "description": "Suite room occupied by 2 adults in full board"
+        }
+      ]
+    },
+    {
+      "hotelId": "hot_3429",
+      "hotelName": "Hotel Quonext-9",
+      "roomIds": [
+        {
+          "id": "SUI_2AD_FB",
+          "description": "Suite room occupied by 2 adults in full board"
+        }
+      ]
+    }
+  ]
+}
+
+```
+
+
 # Update
 
 Use this method to update prices, allotment and stop sales.
 
-> subir precios, cupos y cierres de ventas
-> poner ejemplos
+Sample request:
+
+PUT http://test.easytravelapi.com/rest/yourauthtoken/channel/hotel/inventory
+
+Request body:
+
+```json
+
+{
+  "operations": [
+    {
+      "hotelId": "ho-1245",
+      "roomId": "DBL-HB",
+      "action": "SETPRICE",
+      "startDate": 20180510,
+      "endDate": 20180515,
+      "newValue": "3.15EUR"
+    },
+    {
+      "hotelId": "ho-1245",
+      "roomId": "DBL-FB",
+      "action": "CLOSE",
+      "startDate": 20180302,
+      "endDate": 20180320,
+      "newValue": ""
+    }
+  ]
+}
+
+```
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "Done",
+  "systemTime": "2017-09-19T15:00:50.258"
+}
+
+```
+
 
 # Download bookings
 
