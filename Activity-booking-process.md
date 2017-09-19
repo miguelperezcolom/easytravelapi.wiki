@@ -34,6 +34,125 @@ The ``key`` identifies that price (activity + date) and you will use it in the f
 
 Once you have chosen a price and got your key you will go to step 2.
 
+Sample request:
+
+GET http://test.easytravelapi.com/rest/yourauthtoken/activity/available?start=20180601&end=20180615&resourceid=PMI&pax=3&ages=5
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "3 activities found. It consumed 24 ms in the server.",
+  "systemTime": "2017-09-19T14:49:27.835",
+  "availableActivities": [
+    {
+      "activityId": "act-798789",
+      "name": "Vuelta a Mallorca",
+      "description": "Excursión muy interesante para ver los principales puntos de interés de la isla. Muy recomendada!",
+      "image": "http://www.click-mallorca.com/imgdb/mapa_are1945.jpg",
+      "availableDates": [
+        {
+          "date": 20180615,
+          "time": 915,
+          "key": "berfgyerfer9634r34rg43lefr",
+          "retailPrice": {
+            "currencyIsoCode": "EUR",
+            "value": 200.01
+          },
+          "netPrice": null,
+          "commission": null
+        },
+        {
+          "date": 20180615,
+          "time": 1015,
+          "key": "berfgyerfer9634r34rg43lefr",
+          "retailPrice": {
+            "currencyIsoCode": "EUR",
+            "value": 200.01
+          },
+          "netPrice": null,
+          "commission": null
+        },
+        {
+          "date": 20180615,
+          "time": 1115,
+          "key": "berfgyerfer9634r34rg43lefr",
+          "retailPrice": {
+            "currencyIsoCode": "EUR",
+            "value": 200.01
+          },
+          "netPrice": null,
+          "commission": null
+        }
+      ]
+    },
+    {
+      "activityId": "act-79878e9",
+      "name": "Buceo en Cala Millor",
+      "description": "Excursión muy interesante para ver los principales puntos de interés de la isla. Muy recomendada!",
+      "image": "http://www.click-mallorca.com/imgdb/imagen_listado_exc10309.png",
+      "availableDates": [
+        {
+          "date": 20180615,
+          "time": 0,
+          "key": "berfgyerfer9634der34rg43lefr",
+          "retailPrice": {
+            "currencyIsoCode": "EUR",
+            "value": 250.4
+          },
+          "netPrice": null,
+          "commission": null
+        },
+        {
+          "date": 20180616,
+          "time": 0,
+          "key": "berfgyerfer9634der34rg43lefr",
+          "retailPrice": {
+            "currencyIsoCode": "EUR",
+            "value": 250.4
+          },
+          "netPrice": null,
+          "commission": null
+        },
+        {
+          "date": 20180617,
+          "time": 0,
+          "key": "berfgyerfer9634der34rg43lefr",
+          "retailPrice": {
+            "currencyIsoCode": "EUR",
+            "value": 250.4
+          },
+          "netPrice": null,
+          "commission": null
+        }
+      ]
+    },
+    {
+      "activityId": "act-7987a89",
+      "name": "Aventuras en Jungle Park",
+      "description": "Excursión muy interesante para ver los principales puntos de interés de la isla. Muy recomendada!",
+      "image": "http://www.click-mallorca.com/imgdb/imagen_listado_exc9234.png",
+      "availableDates": [
+        {
+          "date": 20180615,
+          "time": 0,
+          "key": "berfgyerfer9634r34rg433563lefr",
+          "retailPrice": {
+            "currencyIsoCode": "EUR",
+            "value": 100
+          },
+          "netPrice": null,
+          "commission": null
+        }
+      ]
+    }
+  ]
+}
+
+```
+
 # Step 2
 
 In step 2 you will get extra info for that price.
@@ -42,6 +161,56 @@ By calling the ``/activity/pricedetails`` method and passing the key as paramete
 
 
 Now that you know the cancellation costs you can go to step 3 and confirm the booking.
+
+Sample request:
+
+GET http://test.easytravelapi.com/rest/yourauthtoken/activity/pricedetails/wedwedfwe987fe87f9we
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "Price details",
+  "systemTime": "2017-09-19T14:51:42.645",
+  "cancellationCosts": [
+    {
+      "retail": null,
+      "commission": null,
+      "net": {
+        "currencyIsoCode": "EUR",
+        "value": 250.32
+      },
+      "gmttime": "2018-06-05T12:00:00"
+    },
+    {
+      "retail": null,
+      "commission": null,
+      "net": {
+        "currencyIsoCode": "EUR",
+        "value": 400
+      },
+      "gmttime": "2018-07-01T12:00:00"
+    }
+  ],
+  "remarks": [
+    {
+      "type": "IMPORTANT",
+      "text": "This service must be paid in 24 hors. Otherwise it will be automatically cancelled."
+    },
+    {
+      "type": "WARNING",
+      "text": "You must present the voucher that you will receive by email, after payment."
+    },
+    {
+      "type": "INFO",
+      "text": "Have a nice day"
+    }
+  ]
+}
+
+```
 
 # Step 3
 
