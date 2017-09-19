@@ -103,6 +103,55 @@ Bu calling the ``/hotel/pricedetails`` method and passing the key as parameter y
 
 Now that you know the cancellation costs you can go to step 3 and confirm the booking.
 
+
+Sample request:
+
+GET http://test.easytravelapi.com/rest/yourauthtoken/transfer/pricedetails/wfwe98fwe8f7h2332eriobigdsdfc
+
+Response:
+
+```json
+{
+  "statusCode": 200,
+  "msg": "Price details",
+  "systemTime": "2017-09-19T14:40:55.081",
+  "cancellationCosts": [
+    {
+      "retail": null,
+      "commission": null,
+      "net": {
+        "currencyIsoCode": "EUR",
+        "value": 250.32
+      },
+      "gmttime": "2018-06-05T12:00:00"
+    },
+    {
+      "retail": null,
+      "commission": null,
+      "net": {
+        "currencyIsoCode": "EUR",
+        "value": 400
+      },
+      "gmttime": "2018-07-01T12:00:00"
+    }
+  ],
+  "remarks": [
+    {
+      "type": "IMPORTANT",
+      "text": "This service must be paid in 24 hors. Otherwise it will be automatically cancelled."
+    },
+    {
+      "type": "WARNING",
+      "text": "You must present the voucher that you will receive by email, after payment."
+    },
+    {
+      "type": "INFO",
+      "text": "Have a nice day"
+    }
+  ]
+}
+```
+
 # Step 3
 
 In order to confirm the booking you will call the ``/transfer/confirm`` method and you will pass the price ``key`` that we got at the availability step and that we have already used to get the extra info and some more parameters like the lead name and client comments for the hotel.
@@ -111,6 +160,39 @@ The ``/transfer/confirm`` method will return a booking id.
 
 You will be able to use the booking id to later cancel the booking if needed.
 
-***
 
-> añadir ejemplos de mensajes
+Sample request:
+
+PUT http://test.easytravelapi.com/rest/yourauthtoken/transfer/booking
+
+Request body:
+
+```json
+{
+  "key": "546545wedwedwed46w5ed4",
+  "bookingReference": "1234571",
+  "leadName": "MR TEST",
+  "commentsToProvider": "--",
+  "privateComments": "VIP",
+  "incomingFlightNumber": "IB1234",
+  "incomingFlightTime": 1235,
+  "incomingFlightOrigin": "London",
+  "outgoingFlightNumber": "BA4578",
+  "outgoingFlightTime": 915,
+  "outgoingFlightDestination": "Madrid"
+}
+```
+
+Response:
+
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "Booking confirmed ok",
+  "systemTime": "2017-09-19T14:45:47.207",
+  "bookingId": "5643135431"
+}
+
+```
