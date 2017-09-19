@@ -150,8 +150,58 @@ In step 2 you will get extra info for that price.
 
 Bu calling the ``/hotel/pricedetails`` method and passing the key as parameter you will get the cancellations costs and some remarks.
 
-
 Now that you know the cancellation costs you can go to step 3 and confirm the booking.
+
+Sample request:
+
+GET http://test.easytravelapi.com/rest/yourauthtoken/hotel/pricedetails/ouiyued73373ewd89yw9d
+
+
+Sample response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "Price details",
+  "systemTime": "2017-09-19T14:31:41.27",
+  "cancellationCosts": [
+    {
+      "retail": null,
+      "commission": null,
+      "net": {
+        "currencyIsoCode": "EUR",
+        "value": 250.32
+      },
+      "gmttime": "2018-06-05T12:00:00"
+    },
+    {
+      "retail": null,
+      "commission": null,
+      "net": {
+        "currencyIsoCode": "EUR",
+        "value": 400
+      },
+      "gmttime": "2018-07-01T12:00:00"
+    }
+  ],
+  "remarks": [
+    {
+      "type": "IMPORTANT",
+      "text": "This service must be paid in 24 hors. Otherwise it will be automatically cancelled and you may loose your rooms."
+    },
+    {
+      "type": "WARNING",
+      "text": "You will have to pay 3 euros per pax and night for the Ecotasa local tax in any hotel at Illes Balears."
+    },
+    {
+      "type": "INFO",
+      "text": "Reception closed at night hours."
+    }
+  ]
+}
+
+```
 
 # Step 3
 
@@ -161,8 +211,30 @@ The ``/hotel/confirm`` method will return a booking id.
 
 You will be able to use the booking id to later cancel the booking if needed.
 
+Sample request:
 
-***
+PUT http://test.easytravelapi.com/rest/yourauthtoken/hotel/booking
 
+Request payload:
 
-> añadir ejemplos de mensajes
+```json
+{
+  "key": "hewudhwe87we89dew8d7we8f",
+  "bookingReference": "563221",
+  "leadName": "MR TEST",
+  "commentsToProvider": "PLEASE SEE VIEW ROOM",
+  "privateComments": "--"
+}
+```
+
+Response:
+
+```json
+{
+  "statusCode": 200,
+  "msg": "Booking confirmed ok",
+  "systemTime": "2017-09-19T14:34:46.172",
+  "bookingId": "5643135431"
+}
+```
+
