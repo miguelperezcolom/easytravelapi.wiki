@@ -23,6 +23,77 @@ The ``key`` identifies that price (transfer type and vehicle) and you will use i
 
 Once you have chosen a price and got your key you will go to step 2.
 
+
+Sample request:
+
+GET http://test.easytravelapi.com/rest/yourauthtoken/transfer/available?from=tp-1234&to=tp-1114&pax=3&ages=5&bikes=1&incomingdate=20180601&outgoingdate=20180615
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "3 transfers found. It consumed 24 ms in the server.",
+  "systemTime": "2017-09-19T14:39:47.86",
+  "availableTransfers": [
+    {
+      "key": "iwgfwe7t23ygdfywenuqlwefhwe",
+      "type": "SHUTTLE",
+      "vehicle": "Shuttle bus",
+      "description": "Shuttle transfer",
+      "retailPrice": null,
+      "netPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 18.3
+      },
+      "commission": null,
+      "offer": false,
+      "offerText": null,
+      "onRequest": false,
+      "onRequestText": null,
+      "nonRefundable": false
+    },
+    {
+      "key": "iwgfwe7t23ygdfywenuqlweedewfhwe",
+      "type": "PRIVATE",
+      "vehicle": "TAXI 1-4",
+      "description": "Private taxi",
+      "retailPrice": null,
+      "netPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 58
+      },
+      "commission": null,
+      "offer": false,
+      "offerText": null,
+      "onRequest": false,
+      "onRequestText": null,
+      "nonRefundable": false
+    },
+    {
+      "key": "egfoerf8etrf834b34f6",
+      "type": "LUXURY",
+      "vehicle": "MB1-4",
+      "description": "Mercedes Benz limousine w/chofer",
+      "retailPrice": null,
+      "netPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 130.5
+      },
+      "commission": null,
+      "offer": false,
+      "offerText": null,
+      "onRequest": false,
+      "onRequestText": null,
+      "nonRefundable": false
+    }
+  ]
+}
+
+```
+
+
 # Step 2
 
 In step 2 you will get extra info for that price.
