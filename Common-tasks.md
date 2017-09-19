@@ -292,9 +292,14 @@ Response:
 
 ## Get new auth token
 
+Use this method to get a new auth token.
 
-***
+Sample request:
 
+GET http://test.easytravelapi.com/rest/youauthtoken/commons/newtoken
 
+Response:
 
-> añadir ejemplos de mensajes
+```
+oefvoeoveo3r4ri34br34ir3b4br
+```
