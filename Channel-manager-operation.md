@@ -194,6 +194,57 @@ Use this method to download the bookings.
 
 Please refer to your partner to guess if bookings automatically become confirmed or if you need to use the `confirm` method to accept / reject them.
 
+Sample request:
+
+GET http://test.easytravelapi.com/rest/yourauthtoken/channel/roominglist?confirmedfrom=20170921
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "120 bookings found.",
+  "systemTime": "2017-09-19T15:03:00.418",
+  "bookings": [
+    {
+      "bookingId": "9866230462GGWED76",
+      "created": "2017-03-14T23:34:15",
+      "createdBy": "MATEU",
+      "modified": "2017-03-14T23:34:15",
+      "serviceType": "HOTEL",
+      "serviceDescription": "Hotel Java",
+      "start": "20180106",
+      "end": "20180112",
+      "status": "CANCELLED",
+      "leadName": "Sr Java",
+      "retailValue": null,
+      "netValue": {
+        "currencyIsoCode": "EUR",
+        "value": 750.42
+      },
+      "commissionValue": null,
+      "commentsToProvider": null,
+      "privateComments": null,
+      "stays": [
+        {
+          "start": 20180106,
+          "end": 20180112,
+          "roomId": "DBL",
+          "roomName": "Double",
+          "boardBasisId": "HB",
+          "boardBasisName": "Half board",
+          "numberOfRooms": 1,
+          "paxPerRoom": 2,
+          "ages": null
+        }
+      ]
+    }
+  ]
+}
+
+```
+
 
 # Confirm bookings
 
