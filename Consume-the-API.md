@@ -34,7 +34,7 @@ Just add the maven dependency
         <dependency>
             <groupId>org.easytravelapi</groupId>
             <artifactId>easytravelapi-swagger-java-client</artifactId>
-            <version>0.1.9</version>
+            <version>0.1.10</version>
         </dependency>
 ```
 
