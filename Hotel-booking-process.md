@@ -27,6 +27,123 @@ The ``key`` identifies that price (hotel + rooms combination + board basis) and 
 
 Once you have chosen a price and got your key you will go to step 2.
 
+Sample request:
+
+GET http://test.easytravelapi.com/rest/yourauthtoken/hotel/available?resorts=PMI&checkin=20180601&checkout=20180615&occupancies=1x4(4-8)&occupancies=1X2
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "215 hotels returned. It consumed 34 ms in the server.",
+  "systemTime": "2017-09-19T14:01:14.663",
+  "hotels": [
+    {
+      "hotelId": "hot_0",
+      "hotelName": "Hotel Java 0",
+      "hotelCategoryId": "4s",
+      "hotelCategoryName": "****",
+      "longitude": "2.629556",
+      "latitude": "39.6359261",
+      "options": [
+        {
+          "distribution": [
+            {
+              "numberOfRooms": 1,
+              "paxPerRoom": 2,
+              "ages": null,
+              "roomId": "DBL",
+              "roomName": "Double Room",
+              "prices": [
+                {
+                  "key": "5454646546542ECXSAEWUOIDWOEIDGWEDBWIED732732E",
+                  "boardBasisId": "HB",
+                  "boardBasisName": "Half board",
+                  "retailPrice": null,
+                  "netPrice": {
+                    "currencyIsoCode": "EUR",
+                    "value": 200.35
+                  },
+                  "commission": null,
+                  "offer": false,
+                  "offerText": null,
+                  "onRequest": false,
+                  "onRequestText": null,
+                  "nonRefundable": false
+                },
+                {
+                  "key": "87893723idcyw8723879NKHDKBQEWBDEQW92394023DWFEW",
+                  "boardBasisId": "FB",
+                  "boardBasisName": "Full board",
+                  "retailPrice": null,
+                  "netPrice": {
+                    "currencyIsoCode": "EUR",
+                    "value": 500.15
+                  },
+                  "commission": null,
+                  "offer": true,
+                  "offerText": "SPECIAL OFFER -30%",
+                  "onRequest": false,
+                  "onRequestText": null,
+                  "nonRefundable": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "distribution": [
+            {
+              "numberOfRooms": 1,
+              "paxPerRoom": 2,
+              "ages": null,
+              "roomId": "SUI",
+              "roomName": "Suite",
+              "prices": [
+                {
+                  "key": "IGE7FT8473RG324RGBWDEGFL3WGF817FIUERQFVLEFQLFBLFY7747",
+                  "boardBasisId": "HB",
+                  "boardBasisName": "Half board",
+                  "retailPrice": null,
+                  "netPrice": {
+                    "currencyIsoCode": "EUR",
+                    "value": 850
+                  },
+                  "commission": null,
+                  "offer": false,
+                  "offerText": null,
+                  "onRequest": false,
+                  "onRequestText": null,
+                  "nonRefundable": false
+                },
+                {
+                  "key": "WIYUFGLIWEFWIWHWWWEHQEURFPEY9Y4Q33HF9P9FH934HFH3F9ÑFRERF",
+                  "boardBasisId": "FB",
+                  "boardBasisName": "Full board",
+                  "retailPrice": null,
+                  "netPrice": {
+                    "currencyIsoCode": "EUR",
+                    "value": 1240.2
+                  },
+                  "commission": null,
+                  "offer": false,
+                  "offerText": null,
+                  "onRequest": false,
+                  "onRequestText": null,
+                  "nonRefundable": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
 # Step 2
 
 In step 2 you will get extra info for that price.
