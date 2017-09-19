@@ -220,6 +220,33 @@ The ``/activity/confirm`` method will return a booking id.
 
 You will be able to use the booking id to later cancel the booking if needed.
 
-***
 
-> añadir ejemplos de mensajes
+Sample request:
+
+PUT http://test.easytravelapi.com/rest/yourauthtoken/activity/booking
+
+Request body:
+
+```json
+
+{
+  "key": "wiudwueidyiwedw89ed23eg23e23",
+  "leadName": "MR TEST",
+  "commentsToProvider": "THIS IS A TEST",
+  "privateComments": "VIP"
+}
+
+```
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "Booking confirmed ok",
+  "systemTime": "2017-09-19T14:54:14.939",
+  "bookingId": "5643135431"
+}
+
+```
