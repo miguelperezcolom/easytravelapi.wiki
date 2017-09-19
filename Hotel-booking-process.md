@@ -215,7 +215,7 @@ Sample request:
 
 PUT http://test.easytravelapi.com/rest/yourauthtoken/hotel/booking
 
-Request payload:
+Request body:
 
 ```json
 {
