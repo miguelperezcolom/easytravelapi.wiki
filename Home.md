@@ -140,5 +140,5 @@ Perhaps the Beerware model.
 
 
 
-Please contact me if you want to join the project. Everyone is welcome.
+Please contact me if you want to join the project. Everyone is welcome.a
 
