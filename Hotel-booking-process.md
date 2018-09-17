@@ -163,7 +163,128 @@ Sample response:
 
 ```json
 
-{"statusCode":200,"msg":"Price details","systemTime":"2018-09-17T13:27:03.701","status":null,"prices":[{"id":null,"description":null,"retailPrice":{"currencyIsoCode":"EUR","value":1500.32},"commission":{"currencyIsoCode":"EUR","value":250.31},"netPrice":{"currencyIsoCode":"EUR","value":1250.01},"type":"AT_WEB"}],"availableServices":[{"id":"deiuwed8ewud890u23","description":"Continental Buffet","paymentLines":[{"paymentMethod":"WEB","date":20180601,"amount":{"currencyIsoCode":"EUR","value":30.45}}],"retailPrice":{"currencyIsoCode":"EUR","value":30.45},"commission":{"currencyIsoCode":"EUR","value":5.0},"netPrice":{"currencyIsoCode":"EUR","value":25.45}},{"id":"deiuwed8ewud890u23","description":"Spa","paymentLines":[{"paymentMethod":"WEB","date":20180601,"amount":{"currencyIsoCode":"EUR","value":130.45}}],"retailPrice":{"currencyIsoCode":"EUR","value":130.45},"commission":{"currencyIsoCode":"EUR","value":15.0},"netPrice":{"currencyIsoCode":"EUR","value":215.45}}],"cancellationCosts":[{"retail":null,"commission":null,"net":{"currencyIsoCode":"EUR","value":250.32},"gmttime":"2018-06-05T12:00:00"},{"retail":null,"commission":null,"net":{"currencyIsoCode":"EUR","value":400.0},"gmttime":"2018-07-01T12:00:00"}],"remarks":[{"type":"IMPORTANT","text":"This service must be paid in 24 hors. Otherwise it will be automatically cancelled and you may loose your rooms."},{"type":"WARNING","text":"You will have to pay 3 euros per pax and night for the Ecotasa local tax in any hotel at Illes Balears."},{"type":"INFO","text":"Reception closed at night hours."}],"rateKeys":[{"key":"xxx","paxPerRoom":2,"roomName":"DBL STANDART","requestPaymentData":true}],"paymentLines":[]}
+{
+  "statusCode": 200,
+  "msg": "Price details",
+  "systemTime": "2018-09-17T13:27:03.701",
+  "status": null,
+  "prices": [
+    {
+      "id": null,
+      "description": null,
+      "retailPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 1500.32
+      },
+      "commission": {
+        "currencyIsoCode": "EUR",
+        "value": 250.31
+      },
+      "netPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 1250.01
+      },
+      "type": "AT_WEB"
+    }
+  ],
+  "availableServices": [
+    {
+      "id": "deiuwed8ewud890u23",
+      "description": "Continental Buffet",
+      "paymentLines": [
+        {
+          "paymentMethod": "WEB",
+          "date": 20180601,
+          "amount": {
+            "currencyIsoCode": "EUR",
+            "value": 30.45
+          }
+        }
+      ],
+      "retailPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 30.45
+      },
+      "commission": {
+        "currencyIsoCode": "EUR",
+        "value": 5.0
+      },
+      "netPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 25.45
+      }
+    },
+    {
+      "id": "deiuwed8ewud890u23",
+      "description": "Spa",
+      "paymentLines": [
+        {
+          "paymentMethod": "WEB",
+          "date": 20180601,
+          "amount": {
+            "currencyIsoCode": "EUR",
+            "value": 130.45
+          }
+        }
+      ],
+      "retailPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 130.45
+      },
+      "commission": {
+        "currencyIsoCode": "EUR",
+        "value": 15.0
+      },
+      "netPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 215.45
+      }
+    }
+  ],
+  "cancellationCosts": [
+    {
+      "retail": null,
+      "commission": null,
+      "net": {
+        "currencyIsoCode": "EUR",
+        "value": 250.32
+      },
+      "gmttime": "2018-06-05T12:00:00"
+    },
+    {
+      "retail": null,
+      "commission": null,
+      "net": {
+        "currencyIsoCode": "EUR",
+        "value": 400.0
+      },
+      "gmttime": "2018-07-01T12:00:00"
+    }
+  ],
+  "remarks": [
+    {
+      "type": "IMPORTANT",
+      "text": "This service must be paid in 24 hors. Otherwise it will be automatically cancelled and you may loose your rooms."
+    },
+    {
+      "type": "WARNING",
+      "text": "You will have to pay 3 euros per pax and night for the Ecotasa local tax in any hotel at Illes Balears."
+    },
+    {
+      "type": "INFO",
+      "text": "Reception closed at night hours."
+    }
+  ],
+  "rateKeys": [
+    {
+      "key": "xxx",
+      "paxPerRoom": 2,
+      "roomName": "DBL STANDART",
+      "requestPaymentData": true
+    }
+  ],
+  "paymentLines": []
+}
 ```
 
 # Step 3
