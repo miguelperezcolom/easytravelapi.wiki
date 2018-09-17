@@ -154,7 +154,7 @@ Now that you know the cancellation costs you can go to step 3 and confirm the bo
 
 Sample request:
 
-GET http://test.easytravelapi.com/rest/yourauthtoken/hotel/pricedetails/ouiyued73373ewd89yw9d
+POST:  curl -X POST -H 'Content-Type': 'application/json;charset=UTF-8' -H "Accept: application/json" -d "keys=5454646546542ECXSAEWUOIDWOEIDGWEDBWIED732732E" http://test.easytravelapi.com/rest/yourauthtoken/hotel/pricedetails
 
 
 Sample response:
