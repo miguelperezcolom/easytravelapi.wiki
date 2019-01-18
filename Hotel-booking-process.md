@@ -1,6 +1,6 @@
 # Overview
 
-The hotel booking process is a 3 steps task.
+The hotel booking process is a 4 steps task.
 
 This is the use case diagram for the hotel booking process:
 
@@ -16,14 +16,7 @@ And this is the sequence diagram for the hotel booking process:
 
 First you ask for available hotels by calling the ``/hotel/getavailable`` method. This method will return a list of available hotels according to your request (resort, dates and occupation).
 
-So, for each hotel you will get a list of available room combinations that fit your occupation.
-
-For each combination you will also get several prices, one for board basis.
-
-For each price you will get a ``key``.
-
-The ``key`` identifies that price (hotel + rooms combination + board basis) and you will use it in the following steps.
-
+So, for each hotel you will get te best available price for your request (dates and occupation).
 
 Once you have chosen a price and got your key you will go to step 2.
 
