@@ -139,11 +139,154 @@ Response:
 
 # Step 2
 
-In step 2 you will get extra info for that price.
+In step 3 you get the available rates (rooms ad boards) available for the selected hotel.
 
-Bu calling the ``/hotel/pricedetails`` method and passing the key as parameter you will get the cancellations costs and some remarks.
+The user can now choose among the available rates and go on to step 3.
 
-Now that you know the cancellation costs you can go to step 3 and confirm the booking.
+Sample request:
+
+POST
+
+curl -X POST -H 'Content-Type': 'application/json;charset=UTF-8' -H "Accept: application/json" -d "keys=5454646546542ECXSAEWUOIDWOEIDGWEDBWIED732732E" http://test.easytravelapi.com/rest/yourauthtoken/hotel/pricedetails
+
+Sample response:
+
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "Price details",
+  "systemTime": "2018-09-17T13:27:03.701",
+  "status": null,
+  "prices": [
+    {
+      "id": null,
+      "description": null,
+      "retailPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 1500.32
+      },
+      "commission": {
+        "currencyIsoCode": "EUR",
+        "value": 250.31
+      },
+      "netPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 1250.01
+      },
+      "type": "AT_WEB"
+    }
+  ],
+  "availableServices": [
+    {
+      "id": "deiuwed8ewud890u23",
+      "description": "Continental Buffet",
+      "paymentLines": [
+        {
+          "paymentMethod": "WEB",
+          "date": 20180601,
+          "amount": {
+            "currencyIsoCode": "EUR",
+            "value": 30.45
+          }
+        }
+      ],
+      "retailPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 30.45
+      },
+      "commission": {
+        "currencyIsoCode": "EUR",
+        "value": 5.0
+      },
+      "netPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 25.45
+      }
+    },
+    {
+      "id": "deiuwed8ewud890u23",
+      "description": "Spa",
+      "paymentLines": [
+        {
+          "paymentMethod": "WEB",
+          "date": 20180601,
+          "amount": {
+            "currencyIsoCode": "EUR",
+            "value": 130.45
+          }
+        }
+      ],
+      "retailPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 130.45
+      },
+      "commission": {
+        "currencyIsoCode": "EUR",
+        "value": 15.0
+      },
+      "netPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 215.45
+      }
+    }
+  ],
+  "cancellationCosts": [
+    {
+      "retail": null,
+      "commission": null,
+      "net": {
+        "currencyIsoCode": "EUR",
+        "value": 250.32
+      },
+      "gmttime": "2018-06-05T12:00:00"
+    },
+    {
+      "retail": null,
+      "commission": null,
+      "net": {
+        "currencyIsoCode": "EUR",
+        "value": 400.0
+      },
+      "gmttime": "2018-07-01T12:00:00"
+    }
+  ],
+  "remarks": [
+    {
+      "type": "IMPORTANT",
+      "text": "This service must be paid in 24 hors. Otherwise it will be automatically cancelled and you may loose your rooms."
+    },
+    {
+      "type": "WARNING",
+      "text": "You will have to pay 3 euros per pax and night for the Ecotasa local tax in any hotel at Illes Balears."
+    },
+    {
+      "type": "INFO",
+      "text": "Reception closed at night hours."
+    }
+  ],
+  "rateKeys": [
+    {
+      "key": "xxx",
+      "paxPerRoom": 2,
+      "roomName": "DBL STANDART",
+      "requestPaymentData": true
+    }
+  ],
+  "paymentLines": []
+}
+
+```
+
+
+# Step 3
+
+In step 3 you will get extra info for that price.
+
+By calling the ``/hotel/pricedetails`` method and passing the selected rates keys as parameter you will get the cancellations costs and some remarks.
+
+Now that you know the cancellation costs you can go to step 4 and confirm the booking.
 
 Sample request:
 
@@ -280,7 +423,7 @@ Sample response:
 }
 ```
 
-# Step 3
+# Step 4
 
 In order to confirm the booking you will call the ``/hotel/confirm`` method and you will pass the price ``key`` that we got at the availability step and that we have already used to get the extra info and some more parameters like the lead name and client comments for the hotel.
 
