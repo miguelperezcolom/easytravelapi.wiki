@@ -22,7 +22,7 @@ Once you have chosen a price and got your key you will go to step 2.
 
 Sample request:
 
-GET http://test.easytravelapi.com/rest/yourauthtoken/hotel/available?resorts=PMI&checkin=20180601&checkout=20180615&occupancies=1x4(4-8)&occupancies=1X2
+GET http://test.easytravelapi.com/rest/yourauthtoken/hotel/available?resorts=PMI&checkin=20180601&checkout=20180615&occupancies=1x4-4-8&occupancies=1x2
 
 Response:
 
