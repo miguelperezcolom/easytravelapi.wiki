@@ -32,26 +32,26 @@ Response:
   "countries": [
     {
       "resourceId": "cou_es",
-      "name": "Spain",
+      "name":{"en":"Spain","it":"Spain","es":"Spain"},
       "urlFriendlyName": "spain",
       "states": [
         {
           "resourceId": "sta_6363",
-          "name": "Majorca",
+          name":{"en":"Majorca","it":"Majorca","es":"Majorca"},
           "urlFriendlyName": "majorca",
           "cities": [
             {
               "resourceId": "cty_2843",
-              "name": "Palma",
+              "name": {"es":"Palma"},
               "urlFriendlyName": "palma",
               "resources": [
                 {
                   "resourceId": "hot_3764720",
-                  "name": "Hotel Quonext 0",
+                  "name": {"es":"Hotel Quonext 0"},
                   "type": "hotel",
                   "longitude": "2.629556",
                   "latitude": "39.6359261",
-                  "description": "City hotel. 4 stars"
+                  "description": {"en":"City hotel. 4 stars","es":"City hotel. 4 stars"
                 },
 
               ]
@@ -64,8 +64,62 @@ Response:
 }
 
 ```
+## Search Resources
 
+The method `/common/search` is used to search among portfolio resources dynamically
 
+Example rq:
+
+GET
+http://test.easytravelapi.com/rest/yourauthtoken/commons/search?language=es&query=hotel
+
+Response:
+
+```json
+{  
+   "statusCode":200,
+   "msg":"",
+   "systemTime":"2019-04-11T09:48:50.588",
+   "matches":[  
+      {  
+         "resourceId":"hot-26",
+         "name":"Hotel 1",
+         "description":"Hotel in Palma de Mallorca (Majorca)",
+         "metadata":{  
+
+         }
+      }
+   ]
+}
+
+## Search transfer Points
+
+The method `/common/searchtransferpoints` is used to search among destinations pointslike hotels or airports.
+
+Example rq:
+
+GET
+http://test.easytravelapi.com/rest/yourauthtoken/commons/searchtransferpoints?language=es&query=airport
+
+Response:
+
+```json
+
+{  
+   "statusCode":200,
+   "msg":"",
+   "systemTime":"2019-04-11T09:51:52.824",
+   "matches":[  
+      {  
+         "resourceId":"tp-55",
+         "name":"Ibiza Airport",
+         "description":"Ibiza Airport (Ibiza Airport - Ibiza)",
+         "metadata":{  
+
+         }
+      }
+   ]
+}
 
 ## Cancel a booking
 
