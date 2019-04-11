@@ -191,7 +191,7 @@ Use this method to get a resource data sheet.
 
 Sample request:
 
-GET http://test.easytravelapi.com/rest/yourauthtoken/commons/datasheet/hotl-123113
+GET http://test.easytravelapi.com/rest/yourauthtoken/commons/datasheet/hot-2?language=es
 
 Response:
 
