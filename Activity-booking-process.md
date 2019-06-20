@@ -2,9 +2,7 @@
 
 The activity booking process is a 3 steps task.
 
-Remember that activity includes things like excursions and tickets.
-
-> Incluye también paquetes y/o circuitos?
+Remember that activity includes things like excursions.
 
 This is the use case diagram for the hotel booking process:
 
