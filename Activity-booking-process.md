@@ -16,7 +16,7 @@ And this is the sequence diagram for the activity booking process:
 
 # Step 1
 
-First you ask for available hotels by calling the ``/activity/getavailable`` method. This method will return a list of available activities according to your request (resort and dates).
+First you ask for available hotels by calling the ``/activity/available`` method. This method will return a list of available activities according to your request (resort and dates).
 
 So, for each activity you will get a list of available dates that fit your holidays interval.
 
