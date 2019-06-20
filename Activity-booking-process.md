@@ -36,119 +36,410 @@ Once you have chosen a price and got your key you will go to step 2.
 
 Sample request:
 
-GET http://test.easytravelapi.com/rest/yourauthtoken/activity/available?start=20180601&end=20180615&resourceid=PMI&pax=3&ages=5
+GET http://test.easytravelapi.com/rest/yourauthtoken/activity/available?resorts=cou-ES&start=20190620
 
 Response:
 
 ```json
 
-{
-  "statusCode": 200,
-  "msg": "3 activities found. It consumed 24 ms in the server.",
-  "systemTime": "2017-09-19T14:49:27.835",
-  "availableActivities": [
-    {
-      "activityId": "act-798789",
-      "name": "Vuelta a Mallorca",
-      "description": "Excursión muy interesante para ver los principales puntos de interés de la isla. Muy recomendada!",
-      "image": "http://www.click-mallorca.com/imgdb/mapa_are1945.jpg",
-      "availableDates": [
-        {
-          "date": 20180615,
-          "time": 915,
-          "key": "berfgyerfer9634r34rg43lefr",
-          "retailPrice": {
-            "currencyIsoCode": "EUR",
-            "value": 200.01
-          },
-          "netPrice": null,
-          "commission": null
-        },
-        {
-          "date": 20180615,
-          "time": 1015,
-          "key": "berfgyerfer9634r34rg43lefr",
-          "retailPrice": {
-            "currencyIsoCode": "EUR",
-            "value": 200.01
-          },
-          "netPrice": null,
-          "commission": null
-        },
-        {
-          "date": 20180615,
-          "time": 1115,
-          "key": "berfgyerfer9634r34rg43lefr",
-          "retailPrice": {
-            "currencyIsoCode": "EUR",
-            "value": 200.01
-          },
-          "netPrice": null,
-          "commission": null
-        }
-      ]
-    },
-    {
-      "activityId": "act-79878e9",
-      "name": "Buceo en Cala Millor",
-      "description": "Excursión muy interesante para ver los principales puntos de interés de la isla. Muy recomendada!",
-      "image": "http://www.click-mallorca.com/imgdb/imagen_listado_exc10309.png",
-      "availableDates": [
-        {
-          "date": 20180615,
-          "time": 0,
-          "key": "berfgyerfer9634der34rg43lefr",
-          "retailPrice": {
-            "currencyIsoCode": "EUR",
-            "value": 250.4
-          },
-          "netPrice": null,
-          "commission": null
-        },
-        {
-          "date": 20180616,
-          "time": 0,
-          "key": "berfgyerfer9634der34rg43lefr",
-          "retailPrice": {
-            "currencyIsoCode": "EUR",
-            "value": 250.4
-          },
-          "netPrice": null,
-          "commission": null
-        },
-        {
-          "date": 20180617,
-          "time": 0,
-          "key": "berfgyerfer9634der34rg43lefr",
-          "retailPrice": {
-            "currencyIsoCode": "EUR",
-            "value": 250.4
-          },
-          "netPrice": null,
-          "commission": null
-        }
-      ]
-    },
-    {
-      "activityId": "act-7987a89",
-      "name": "Aventuras en Jungle Park",
-      "description": "Excursión muy interesante para ver los principales puntos de interés de la isla. Muy recomendada!",
-      "image": "http://www.click-mallorca.com/imgdb/imagen_listado_exc9234.png",
-      "availableDates": [
-        {
-          "date": 20180615,
-          "time": 0,
-          "key": "berfgyerfer9634r34rg433563lefr",
-          "retailPrice": {
-            "currencyIsoCode": "EUR",
-            "value": 100
-          },
-          "netPrice": null,
-          "commission": null
-        }
-      ]
-    }
-  ]
+{  
+   "statusCode":200,
+   "msg":"Done",
+   "systemTime":"2019-06-20T09:43:11.194",
+   "labels":[  
+      {  
+         "id":"1",
+         "name":"Ocio"
+      },
+      {  
+         "id":"2",
+         "name":"Caribe"
+      },
+      {  
+         "id":"3",
+         "name":"Aventuras"
+      },
+      {  
+         "id":"4",
+         "name":"Familia"
+      },
+      {  
+         "id":"5",
+         "name":"Emociones fuertes"
+      }
+   ],
+   "minPrice":29.82,
+   "maxPrice":953.51,
+   "availableActivities":[  
+      {  
+         "activityId":"exc-158",
+         "name":"Samaná El Limón",
+         "description":"latine accusata in honestatis consequat melius dicat liber curae voluptatum senserit nibh class vituperata eu erat mea sagittis ipsum oratio eripuit nostrum hendrerit maximus imperdiet postulant",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":393.74
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"3",
+               "name":"Aventuras"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-159",
+         "name":"Los Haitises National Park",
+         "description":"porta viverra te repudiare eros vituperatoribus vocent nisl malesuada postea pellentesque tibique ocurreret civibus pro decore idque libris laoreet molestiae quem adolescens no sapientem nonumes arcu liber animal",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":106.02
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"4",
+               "name":"Familia"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-163",
+         "name":"Super Saona",
+         "description":"impetus aliquip ornatus suspendisse laudem est vituperata conceptam saperet qualisque fabulas massa dui quot placerat partiendo quem atomorum menandri falli necessitatibus maiorum in",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":153.99
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"4",
+               "name":"Familia"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-167",
+         "name":"Viva Safari",
+         "description":"per repudiare blandit amet conceptam cum atomorum sea meliore constituam a maecenas erroribus definiebas mauris sanctus adversarium eruditi qui duis id rutrum salutatus",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":872.32
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"4",
+               "name":"Familia"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-169",
+         "name":"Blue Caribe Catamaran",
+         "description":"sociis no inani adipiscing eos potenti feugiat tortor dignissim consequat taciti sit pellentesque conclusionemque autem unum qui fames ei quas constituto doming",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":267.37
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"3",
+               "name":"Aventuras"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-170",
+         "name":"Horseback Riding at “Cueva de Chico”",
+         "description":"blandit facilisi fabellas rhoncus integer bibendum tamquam natum eros primis aliquet aliquip reprehendunt volutpat iisque qui evertitur neglegentur viderer dissentiunt",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":216.45
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"3",
+               "name":"Aventuras"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-173",
+         "name":"Bayahibe Snorkeling",
+         "description":"nihil blandit civibus tractatos veritus tibique conubia consequat libero dis delenit quidam pretium dictas luctus mus nullam quot tacimates tacimates constituto sonet hendrerit ocurreret atomorum vim adolescens alia dapibus",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":444.96
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"4",
+               "name":"Familia"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-174",
+         "name":"Saona Exclusive",
+         "description":"postea facilisi patrioque primis utroque electram odio suavitate ancillae urna appetere gubergren electram suscipit postulant legimus solum corrumpit quo sale",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":194.13
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"1",
+               "name":"Ocio"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-155",
+         "name":"Horseback Riding to Padre Nuestro",
+         "description":"bibendum lobortis quam iusto ultrices conceptam in alterum viderer agam sagittis numquam magnis voluptatibus quas evertitur omnesque nec massa rhoncus suscipiantur invenire fastidii egestas ante facilis vocibus",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":440.65
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"4",
+               "name":"Familia"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-156",
+         "name":"Ziplines Adventure",
+         "description":"doctus varius cetero veniam iuvaret nec sociosqu suscipiantur potenti discere brute laoreet lacus mea decore sapientem potenti malorum at et fermentum quo",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":737.16
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"1",
+               "name":"Ocio"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-157",
+         "name":"Crazy Wheels – Quad & Buggy",
+         "description":"sociis interdum inimicus convallis torquent sadipscing fastidii dis doming hendrerit eloquentiam utroque nec singulis quisque ocurreret eum deserunt praesent veniam",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":953.51
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"5",
+               "name":"Emociones fuertes"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-161",
+         "name":"Dominibus Chavón",
+         "description":"doming sententiae dicant tempor imperdiet honestatis congue eum qui ipsum id oporteat volutpat dignissim solum instructior signiferumque dicunt egestas hinc vero omittantur in omittantur putent ornare",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":29.82
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"1",
+               "name":"Ocio"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-162",
+         "name":"Saona Combo",
+         "description":"impetus fuisset intellegat consequat vix falli per vis atomorum his graece morbi tincidunt ipsum consectetur habitasse accommodare vivendo voluptatibus detraxit luctus et aperiri veri dapibus cubilia dictas",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":802.32
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"5",
+               "name":"Emociones fuertes"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-164",
+         "name":"Santo Domingo City Tour",
+         "description":"inceptos persius porttitor ultrices dapibus tritani malorum semper est libero salutatus porro sollicitudin dicunt fringilla te luptatum tellus periculis persius appareat nisl fugit vivendo pharetra fugit",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":93.01
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"4",
+               "name":"Familia"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-165",
+         "name":"Deep Sea Fishing",
+         "description":"nec possit viderer montes malesuada fusce eripuit ferri theophrastus potenti doctus urbanitas corrumpit moderatius ullamcorper commune veniam ad sem populo praesent suas",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":634.17
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"2",
+               "name":"Caribe"
+            }
+         ]
+      },
+      {  
+         "activityId":"exc-172",
+         "name":"Whales watching – Samaná Bay",
+         "description":"tempus amet ponderum iaculis omittantur docendi legimus ac sociis posidonium eirmod fastidii nunc tota nonumy voluptatum alienum erroribus sumo leo hac adhuc ex mattis ferri ferri",
+         "image":"http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg",
+         "bestDeal":{  
+            "retailPrice":{  
+               "currencyIsoCode":"EUR",
+               "value":339.82
+            },
+            "netPrice":null,
+            "commission":null,
+            "offerText":null,
+            "beforeOfferPrice":null,
+            "offer":false
+         },
+         "labels":[  
+            {  
+               "id":"3",
+               "name":"Aventuras"
+            }
+         ]
+      }
+   ]
 }
 
 ```
