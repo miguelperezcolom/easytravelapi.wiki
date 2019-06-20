@@ -140,8 +140,21 @@ Response:
 
 In step 2 you will get extra info for that price.
 
-By calling the ``/activity/pricedetails`` method and passing the key as parameter you will get the cancellations costs and some remarks.
+The extra info must be gathered by issuing 4 requests:
 
+- calendar
+- rates
+- excursion datasheet
+- price datails, when the user has chosen date, shift and pickup point
+
+
+By calling the ``/cms/activityavailabilitycalendar`` method and passing the excursion id as parameter you will get the dates when this excursion is available.
+
+By calling the ``/activity/rates`` method and passing the excursion id and date as parameter you will get available shifts and pickup points.
+
+By calling the ``/commons/datasheet`` method and passing the excursion id you will get the excursion related infor as description, features and images.
+
+By calling the ``/activity/pricedetails`` method and passing excursion key as parameter you will get the cancellations costs and some remarks.
 
 Now that you know the cancellation costs you can go to step 3 and confirm the booking.
 
