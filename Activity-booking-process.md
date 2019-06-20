@@ -145,6 +145,7 @@ The extra info must be gathered by issuing 4 requests:
 - calendar
 - rates
 - excursion datasheet
+- check availability, when the user has chosen date, shift and pickup point
 - price datails, when the user has chosen date, shift and pickup point
 
 
@@ -152,9 +153,11 @@ By calling the ``/cms/activityavailabilitycalendar`` method and passing the excu
 
 By calling the ``/activity/rates`` method and passing the excursion id and date as parameter you will get available shifts and pickup points.
 
-By calling the ``/commons/datasheet`` method and passing the excursion id you will get the excursion related infor as description, features and images.
+By calling the ``/commons/datasheet`` method and passing the excursion id you will get the excursion related info as description, features and images.
 
-By calling the ``/activity/pricedetails`` method and passing excursion key as parameter you will get the cancellations costs and some remarks.
+By calling the ``/activity/check`` method and passing the excursion id you will know if that excursion is available for that date, shift and pickup point and you will get the key to go on.
+
+By calling the ``/activity/pricedetails`` method and passing key as parameter you will get the cancellations costs and some remarks.
 
 Now that you know the cancellation costs you can go to step 3 and confirm the booking.
 
@@ -414,7 +417,29 @@ Response:
 
 
 
-GET http://test.easytravelapi.com/rest/yourauthtoken/activity/pricedetails/wedwedfwe987fe87f9we
+GET http://test.easytravelapi.com/rest/yourauthtoken/activity/check/exc-158?language=es&adults=2&children=0&date=20190628&variant=166&shift=7&pickup=x&activityLanguage=es
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "Done",
+  "systemTime": "2019-06-20T10:46:52.592",
+  "available": true,
+  "value": {
+    "currencyIsoCode": "EUR",
+    "value": 393.74
+  },
+  "key": "ewogICJkYXRlIiA6IDIwMTkwNzIzLAogICJhY3Rpdml0eSIgOiAiMTU4IiwKICAiY2hpbGRyZW4iIDogMCwKICAiYWR1bHRzIiA6IDEsCiAgInNoaWZ0IiA6ICI3IiwKICAidmFyaWFudCIgOiAiMTY2IiwKICAicGlja3VwIiA6ICJ4IiwKICAibGFuZ3VhZ2UiIDogImVzIiwKICAidG9rZW4iIDogImV5QWlZM0psWVhSbFpDSTZJQ0pHY21rZ1RXRnlJREl5SURFd09qSXlPakk1SUVORlZDQXlNREU1SWl3Z0luVnpaWEpKWkNJNklDSmhaRzFwYmlJc0lDSmhaMlZ1WTNsSlpDSTZJQ0l6SW4wPSIsCiAgImFjdGl2aXR5TGFuZ3VhZ2UiIDogImVzIgp9"
+}
+
+```
+
+
+
+GET http://test.easytravelapi.com/rest/yourauthtoken/activity/pricedetails/ewogICJkYXRlIiA6IDIwMTkw
 
 Response:
 
@@ -423,41 +448,30 @@ Response:
 {
   "statusCode": 200,
   "msg": "Price details",
-  "systemTime": "2017-09-19T14:51:42.645",
-  "cancellationCosts": [
-    {
-      "retail": null,
-      "commission": null,
-      "net": {
-        "currencyIsoCode": "EUR",
-        "value": 250.32
-      },
-      "gmttime": "2018-06-05T12:00:00"
+  "systemTime": "2019-06-20T10:56:31.873",
+  "key": null,
+  "supplements": [],
+  "priceLines": [],
+  "total": {
+    "retailPrice": {
+      "currencyIsoCode": "EUR",
+      "value": 295.31
     },
-    {
-      "retail": null,
-      "commission": null,
-      "net": {
-        "currencyIsoCode": "EUR",
-        "value": 400
-      },
-      "gmttime": "2018-07-01T12:00:00"
-    }
-  ],
+    "netPrice": null,
+    "commission": null,
+    "offerText": null,
+    "beforeOfferPrice": null,
+    "offer": false
+  },
+  "paymentLines": [],
+  "cancellationCosts": [],
   "remarks": [
     {
-      "type": "IMPORTANT",
-      "text": "This service must be paid in 24 hors. Otherwise it will be automatically cancelled."
-    },
-    {
-      "type": "WARNING",
-      "text": "You must present the voucher that you will receive by email, after payment."
-    },
-    {
       "type": "INFO",
-      "text": "Have a nice day"
+      "text": "This is a test booking. IT IS NOT VALID."
     }
-  ]
+  ],
+  "paymentMethods": []
 }
 
 ```
