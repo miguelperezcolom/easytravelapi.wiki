@@ -313,11 +313,29 @@ Response:
 {
   "statusCode": 200,
   "msg": "Done",
-  "systemTime": "2019-06-20T10:01:24.061",
-  "variants": [],
+  "systemTime": "2019-06-20T10:25:03.057",
+  "variants": [
+    {
+      "key": "166",
+      "name": "VIP",
+      "description": "Solo variante VIP disponible",
+      "bestDeal": {
+        "retailPrice": {
+          "currencyIsoCode": "EUR",
+          "value": 393.74
+        },
+        "netPrice": null,
+        "commission": null,
+        "offerText": null,
+        "beforeOfferPrice": null,
+        "offer": false
+      },
+      "pricePer": null
+    }
+  ],
   "shifts": [
     {
-      "id": "18",
+      "id": "7",
       "name": "8h30-18h30",
       "languages": [
         {
