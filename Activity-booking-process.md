@@ -448,14 +448,26 @@ Response:
 {
   "statusCode": 200,
   "msg": "Price details",
-  "systemTime": "2019-06-20T10:56:31.873",
-  "key": null,
+  "systemTime": "2019-06-20T11:03:09.83",
+  "key": "ewogICJkYXRlIiA6IDIwMTkwNzIzLAogICJhY3Rpdml0eSIgOiAiMTU4IiwKICAiY2hpbGRyZW4iIDogMCwKICAiYWR1bHRzIiA6IDEsCiAgInNoaWZ0IiA6ICI3IiwKICAidmFyaWFudCIgOiAiMTY2IiwKICAicGlja3VwIiA6ICJ4IiwKICAibGFuZ3VhZ2UiIDogImVzIiwKICAidG9rZW4iIDogImV5QWlZM0psWVhSbFpDSTZJQ0pHY21rZ1RXRnlJREl5SURFd09qSXlPakk1SUVORlZDQXlNREU1SWl3Z0luVnpaWEpKWkNJNklDSmhaRzFwYmlJc0lDSmhaMlZ1WTNsSlpDSTZJQ0l6SW4wPSIsCiAgImFjdGl2aXR5TGFuZ3VhZ2UiIDogImVzIgp9",
   "supplements": [],
-  "priceLines": [],
+  "priceLines": [
+    {
+      "id": "1",
+      "description": "Samaná El Limón from 2019-07-23 to 2019-07-23 for 1 pax",
+      "retailPrice": {
+        "currencyIsoCode": "EUR",
+        "value": 393.74
+      },
+      "commission": null,
+      "netPrice": null,
+      "type": "OTROS"
+    }
+  ],
   "total": {
     "retailPrice": {
       "currencyIsoCode": "EUR",
-      "value": 295.31
+      "value": 393.74
     },
     "netPrice": null,
     "commission": null,
@@ -478,9 +490,9 @@ Response:
 
 # Step 3
 
-In order to confirm the booking you will call the ``/activity/confirm`` method and you will pass the price ``key`` that we got at the availability step and that we have already used to get the extra info and some more parameters like the lead name and client comments for the provider.
+In order to confirm the booking you will call the ``/activity/booking`` method and you will pass the price ``key`` that we got at the availability step and that we have already used to get the extra info and some more parameters like the lead name and client comments for the provider.
 
-The ``/activity/confirm`` method will return a booking id.
+The ``/activity/booking`` method will return a booking id.
 
 You will be able to use the booking id to later cancel the booking if needed.
 
@@ -494,10 +506,16 @@ Request body:
 ```json
 
 {
-  "key": "wiudwueidyiwedw89ed23eg23e23",
-  "leadName": "MR TEST",
-  "commentsToProvider": "THIS IS A TEST",
-  "privateComments": "VIP"
+  "language": "es",
+  "key": "ewogICJkYXRlIiA6IDIwMTkwNzIzLAogICJhY3Rpdml0eSIgOiAiMTU4IiwKICAiY2hpbGRyZW4iIDogMCwKICAiYWR1bHRzIiA6IDEsCiAgInNoaWZ0IiA6ICI3IiwKICAidmFyaWFudCIgOiAiMTY2IiwKICAicGlja3VwIiA6ICJ4IiwKICAibGFuZ3VhZ2UiIDogImVzIiwKICAidG9rZW4iIDogImV5QWlZM0psWVhSbFpDSTZJQ0pHY21rZ1RXRnlJREl5SURFd09qSXlPakk1SUVORlZDQXlNREU1SWl3Z0luVnpaWEpKWkNJNklDSmhaRzFwYmlJc0lDSmhaMlZ1WTNsSlpDSTZJQ0l6SW4wPSIsCiAgImFjdGl2aXR5TGFuZ3VhZ2UiIDogImVzIgp9",
+  "captchaToken": "03AOLTBLQvLAiRP4bQUEhoyLPzdtADZaiS7CLWLt_C3PjEicd0T4tRetEgUun-5KlgY8wLqnTIiCVOPOdowiuNkndnf_ssZLZIfGp5feb7yvv5l8nJSxLA3-WVkfkaFQkWAm-gabPCUTX_JrU0LKGy5ibNsVEoYEBWbZMqCRpTDs8RiSfEW3gPxYuPN8o1EYeUrbNMymOBbAZJzovMDu9XIyPVT000wWic6VrJqZZk7HdtSDUcloahcSPJtK-45P-EvuHaV2dAYu8ge2ysuoWVrl2AeKFuKtU8SuVlz4h5PNuGjaUzeIr8LuxL_XgB7xSq5rs_H-vramZlYcq9ONdktlxmlT5x0NFBvQ",
+  "supplementIds": null,
+  "bookingReference": "190620110437",
+  "leadName": "Miguel Pérez Colom",
+  "commentsToProvider": "test booking please",
+  "roomNumber": null,
+  "phoneNumber": "+346296020546",
+  "email": "miguelperezcolom@gmail.com"
 }
 
 ```
@@ -509,8 +527,10 @@ Response:
 {
   "statusCode": 200,
   "msg": "Booking confirmed ok",
-  "systemTime": "2017-09-19T14:54:14.939",
-  "bookingId": "5643135431"
+  "systemTime": "2019-06-20T11:04:37.452",
+  "bookingId": "203",
+  "availableServices": null,
+  "paymentUrl": "<form name=f action='https://sis-t.redsys.es:25443/sis/realizarPago' method='post'><input type='hidden' name=Ds_SignatureVersion value='HMAC_SHA256_V1' /><input type='hidden' name=Ds_MerchantParameters value='eyJEU19NRVJDSEFOVF9VUkxLTyI6Imh0dHBzOi8vc2FuYm94MS5xdW90cmF2ZWwuZXUvdHB2L2tvIiwiRFNfTUVSQ0hBTlRfVFJBTlNBQ1RJT05UWVBFIjoiMCIsIkRTX01FUkNIQU5UX0NVUlJFTkNZIjoiOTc4IiwiRFNfTUVSQ0hBTlRfTUVSQ0hBTlRDT0RFIjoiMDc5MTk0NjQzIiwiRFNfTUVSQ0hBTlRfVEVSTUlOQUwiOiIwMDMiLCJEU19NRVJDSEFOVF9VUkxPSyI6Imh0dHBzOi8vc2FuYm94MS5xdW90cmF2ZWwuZXUvdHB2L29rIiwiRFNfTUVSQ0hBTlRfTUVSQ0hBTlRVUkwiOiJodHRwczovL3NhbmJveDEucXVvdHJhdmVsLmV1L3Rwdi9ub3RpZmljYWNpb24vNzEiLCJEU19NRVJDSEFOVF9BTU9VTlQiOiIzOTM3NCIsIkRTX01FUkNIQU5UX09SREVSIjoiMDA3MSJ9' /><input type='hidden' name=Ds_Signature value='L0/yfi2eO3DU/xCASmAzw5awQJu3Q8ICYpxShwCndJs=' /><input type='submit' class='btn btn-primary' value='PAY NOW' /></form>"
 }
 
 ```
