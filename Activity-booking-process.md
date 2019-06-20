@@ -158,7 +158,151 @@ By calling the ``/activity/pricedetails`` method and passing excursion key as pa
 
 Now that you know the cancellation costs you can go to step 3 and confirm the booking.
 
-Sample request:
+Sample requests:
+
+GET test.easytravelapi.com/rest/yourauthtoken/cms/activityavailabilitycalendar?resorts=exc-159
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "Calendar shows 195 available days. It consumed 10 ms in the server.",
+  "systemTime": "2019-06-20T10:01:24.061",
+  "months": [
+    {
+      "title": "JUNE 2019",
+      "year": 2019,
+      "month": 6,
+      "weeks": [
+        {
+          "days": [
+            {
+              "id": 0,
+              "posInWeek": 0,
+              "day": 0,
+              "date": null,
+              "styleName": null,
+              "blank": true
+            },
+            {
+              "id": 0,
+              "posInWeek": 0,
+              "day": 0,
+              "date": null,
+              "styleName": null,
+              "blank": true
+            },
+            {
+              "id": 0,
+              "posInWeek": 0,
+              "day": 0,
+              "date": null,
+              "styleName": null,
+              "blank": true
+            },
+            {
+              "id": 0,
+              "posInWeek": 0,
+              "day": 0,
+              "date": null,
+              "styleName": null,
+              "blank": true
+            },
+            {
+              "id": 0,
+              "posInWeek": 0,
+              "day": 0,
+              "date": null,
+              "styleName": null,
+              "blank": true
+            },
+            {
+              "id": 20190601,
+              "posInWeek": 6,
+              "day": 1,
+              "date": "2019-06-01",
+              "styleName": "na",
+              "blank": false
+            },
+            {
+              "id": 20190602,
+              "posInWeek": 7,
+              "day": 2,
+              "date": "2019-06-02",
+              "styleName": "na",
+              "blank": false
+            }
+          ]
+        },
+...
+        {
+          "days": [
+            {
+              "id": 20210125,
+              "posInWeek": 1,
+              "day": 25,
+              "date": "2021-01-25",
+              "styleName": "na",
+              "blank": false
+            },
+            {
+              "id": 20210126,
+              "posInWeek": 2,
+              "day": 26,
+              "date": "2021-01-26",
+              "styleName": "na",
+              "blank": false
+            },
+            {
+              "id": 20210127,
+              "posInWeek": 3,
+              "day": 27,
+              "date": "2021-01-27",
+              "styleName": "na",
+              "blank": false
+            },
+            {
+              "id": 20210128,
+              "posInWeek": 4,
+              "day": 28,
+              "date": "2021-01-28",
+              "styleName": "na",
+              "blank": false
+            },
+            {
+              "id": 20210129,
+              "posInWeek": 5,
+              "day": 29,
+              "date": "2021-01-29",
+              "styleName": "na",
+              "blank": false
+            },
+            {
+              "id": 20210130,
+              "posInWeek": 6,
+              "day": 30,
+              "date": "2021-01-30",
+              "styleName": "na",
+              "blank": false
+            },
+            {
+              "id": 20210131,
+              "posInWeek": 7,
+              "day": 31,
+              "date": "2021-01-31",
+              "styleName": "na",
+              "blank": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+```
 
 GET http://test.easytravelapi.com/rest/yourauthtoken/activity/pricedetails/wedwedfwe987fe87f9we
 
