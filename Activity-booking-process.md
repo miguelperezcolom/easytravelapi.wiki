@@ -160,7 +160,7 @@ Now that you know the cancellation costs you can go to step 3 and confirm the bo
 
 Sample requests:
 
-GET test.easytravelapi.com/rest/yourauthtoken/cms/activityavailabilitycalendar?resorts=exc-159
+GET http://test.easytravelapi.com/rest/yourauthtoken/cms/activityavailabilitycalendar?resorts=exc-159
 
 Response:
 
@@ -303,6 +303,98 @@ Response:
 }
 
 ```
+
+GET http://test.easytravelapi.com/rest/yourauthtoken/activity/rates/exc-159?date=20190620&language=es
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "Done",
+  "systemTime": "2019-06-20T10:01:24.061",
+  "variants": [],
+  "shifts": [
+    {
+      "id": "18",
+      "name": "8h30-18h30",
+      "languages": [
+        {
+          "id": "es",
+          "name": "Español"
+        }
+      ],
+      "pickups": [
+        {
+          "id": "x",
+          "name": "Sin recogida"
+        }
+      ]
+    }
+  ]
+}
+
+```
+
+
+GET http://test.easytravelapi.com/rest/yourauthtoken/commons/datasheet/exc-159?language=es
+
+Response:
+
+```json
+
+{
+  "statusCode": 200,
+  "msg": "Resouce id exc-159 found",
+  "systemTime": "2019-06-20T10:01:24.061",
+  "values": [
+    {
+      "key": "id",
+      "value": "159"
+    },
+    {
+      "key": "name",
+      "value": "Los Haitises National Park"
+    },
+    {
+      "key": "resort/id",
+      "value": "1"
+    },
+    {
+      "key": "resort/name",
+      "value": "Palma de Mallorca"
+    },
+    {
+      "key": "state/id",
+      "value": "1"
+    },
+    {
+      "key": "state/name",
+      "value": "Majorca"
+    },
+    {
+      "key": "country/code",
+      "value": "ES"
+    },
+    {
+      "key": "country/name",
+      "value": "Spain"
+    },
+    {
+      "key": "description",
+      "value": "nisl dui consequat nibh assueverit ius fuisset ferri eos et cum amet ei expetendis dicta integer persius conceptam morbi idque sea consetetur possit petentium quaeque bibendum cras"
+    },
+    {
+      "key": "images/main",
+      "value": "http://www.exploreviva.com/wp-content/uploads/2017/07/exc-saonasup.jpg"
+    }
+  ]
+}
+
+```
+
+
 
 GET http://test.easytravelapi.com/rest/yourauthtoken/activity/pricedetails/wedwedfwe987fe87f9we
 
