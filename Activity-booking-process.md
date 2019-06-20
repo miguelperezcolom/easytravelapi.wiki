@@ -136,7 +136,7 @@ Response:
 
 # Step 2
 
-In step 2 you will get extra info for that price.
+In step 2 you will get extra info for that excursion.
 
 The extra info must be gathered by issuing 4 requests:
 
