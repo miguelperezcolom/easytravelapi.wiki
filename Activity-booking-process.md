@@ -6,7 +6,7 @@ Remember that activity includes things like excursions.
 
 This is the use case diagram for the hotel booking process:
 
-![sequence diagram for the activity booking process](https://github.com/miguelperezcolom/easytravelapi/raw/master/doc/images/usecase003.png)
+![sequence diagram for the activity booking process](https://github.com/miguelperezcolom/easytravelapi/raw/master/doc/images/act-usecase-1.png)
 
 And this is the sequence diagram for the activity booking process:
 
