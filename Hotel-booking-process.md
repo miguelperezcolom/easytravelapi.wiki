@@ -233,16 +233,12 @@ Response:
 
 {
   "statusCode": 200,
-  "msg": "Booking confirmed ok",
-  "systemTime": "2019-06-21T12:57:05.352",
-  "bookingId": "5643135431",
-  "availableServices": [
-    "traslado",
-    "excursion"
-  ],
-  "paymentUrl": "https://www.paypal.com"
+  "msg": "Booking confirmed with id 209. It consumed 954 ms in the server.",
+  "systemTime": "2019-06-21T12:52:50.822",
+  "bookingId": "209",
+  "availableServices": null,
+  "paymentUrl": "<form name=f action='https://sis-t.redsys.es:25443/sis/realizarPago' method='post'><input type='hidden' name=Ds_SignatureVersion value='HMAC_SHA256_V1' /><input type='hidden' name=Ds_MerchantParameters value='eyJEU19NRVJDSEFOVF9VUkxLTyI6Imh0dHBzOi8vc2FuYm94MS5xdW90cmF2ZWwuZXUvdHB2L2tvIiwiRFNfTUVSQ0hBTlRfVFJBTlNBQ1RJT05UWVBFIjoiMCIsIkRTX01FUkNIQU5UX0NVUlJFTkNZIjoiOTc4IiwiRFNfTUVSQ0hBTlRfTUVSQ0hBTlRDT0RFIjoiMDc5MTk0NjQzIiwiRFNfTUVSQ0hBTlRfVEVSTUlOQUwiOiIwMDMiLCJEU19NRVJDSEFOVF9VUkxPSyI6Imh0dHBzOi8vc2FuYm94MS5xdW90cmF2ZWwuZXUvdHB2L29rIiwiRFNfTUVSQ0hBTlRfTUVSQ0hBTlRVUkwiOiJodHRwczovL3NhbmJveDEucXVvdHJhdmVsLmV1L3Rwdi9ub3RpZmljYWNpb24vNzciLCJEU19NRVJDSEFOVF9BTU9VTlQiOiIxMjU0OTYiLCJEU19NRVJDSEFOVF9PUkRFUiI6IjAwNzcifQ==' /><input type='hidden' name=Ds_Signature value='w/t3JuQPBPDCLZ61E5A/2OuF0R4XN9RwevGb1SzDlBQ=' /><input type='submit' class='btn btn-primary' value='PAY NOW' /></form>"
 }
-
 
 ```
 
