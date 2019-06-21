@@ -101,7 +101,9 @@ Sample request:
 
 POST
 
-curl 'https://test.easytravelapi.com/rest/yourauthtoken/hotel/rates' -H 'Accept: application/json, text/plain, */*' -H 'Content-Type: application/json' --data-binary '{"hotelId":"hot-2","checkin":"20190813","checkout":"20190820","occupancies":"1x2","language":"es"}' --compressed
+
+curl 'https://test.easytravelapi.com/rest/yourauthtoken/hotel/rates' -H 'Content-Type: application/json' --data-binary '{"hotelId":"hot-2","checkin":"20190813","checkout":"20190820","occupancies":"1x2","language":"es"}' --compressed
+
 
 Sample response:
 
