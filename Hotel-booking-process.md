@@ -93,7 +93,7 @@ Response:
 
 # Step 2
 
-In step 3 you get the available rates (rooms ad boards) available for the selected hotel.
+In step 2 you get the available rates (rooms ad boards) available for the selected hotel.
 
 The user can now choose among the available rates and go on to step 3.
 
@@ -112,125 +112,45 @@ Sample response:
 
 {
   "statusCode": 200,
-  "msg": "Price details",
-  "systemTime": "2018-09-17T13:27:03.701",
-  "status": null,
-  "prices": [
+  "msg": "1 rates returned. It consumed 3 ms in the server. Stats took 0 ms.",
+  "systemTime": "2019-06-21T11:27:51.617",
+  "newHotelkey": null,
+  "rates": [
     {
-      "id": null,
-      "description": null,
-      "retailPrice": {
-        "currencyIsoCode": "EUR",
-        "value": 1500.32
-      },
-      "commission": {
-        "currencyIsoCode": "EUR",
-        "value": 250.31
-      },
-      "netPrice": {
-        "currencyIsoCode": "EUR",
-        "value": 1250.01
-      },
-      "type": "AT_WEB"
-    }
-  ],
-  "availableServices": [
-    {
-      "id": "deiuwed8ewud890u23",
-      "description": "Continental Buffet",
-      "paymentLines": [
-        {
-          "paymentMethod": "WEB",
-          "date": 20180601,
-          "amount": {
-            "currencyIsoCode": "EUR",
-            "value": 30.45
-          }
-        }
-      ],
-      "retailPrice": {
-        "currencyIsoCode": "EUR",
-        "value": 30.45
-      },
-      "commission": {
-        "currencyIsoCode": "EUR",
-        "value": 5.0
-      },
-      "netPrice": {
-        "currencyIsoCode": "EUR",
-        "value": 25.45
-      }
-    },
-    {
-      "id": "deiuwed8ewud890u23",
-      "description": "Spa",
-      "paymentLines": [
-        {
-          "paymentMethod": "WEB",
-          "date": 20180601,
-          "amount": {
-            "currencyIsoCode": "EUR",
-            "value": 130.45
-          }
-        }
-      ],
-      "retailPrice": {
-        "currencyIsoCode": "EUR",
-        "value": 130.45
-      },
-      "commission": {
-        "currencyIsoCode": "EUR",
-        "value": 15.0
-      },
-      "netPrice": {
-        "currencyIsoCode": "EUR",
-        "value": 215.45
-      }
-    }
-  ],
-  "cancellationCosts": [
-    {
-      "retail": null,
-      "commission": null,
-      "net": {
-        "currencyIsoCode": "EUR",
-        "value": 250.32
-      },
-      "gmttime": "2018-06-05T12:00:00"
-    },
-    {
-      "retail": null,
-      "commission": null,
-      "net": {
-        "currencyIsoCode": "EUR",
-        "value": 400.0
-      },
-      "gmttime": "2018-07-01T12:00:00"
-    }
-  ],
-  "remarks": [
-    {
-      "type": "IMPORTANT",
-      "text": "This service must be paid in 24 hors. Otherwise it will be automatically cancelled and you may loose your rooms."
-    },
-    {
-      "type": "WARNING",
-      "text": "You will have to pay 3 euros per pax and night for the Ecotasa local tax in any hotel at Illes Balears."
-    },
-    {
-      "type": "INFO",
-      "text": "Reception closed at night hours."
-    }
-  ],
-  "rateKeys": [
-    {
-      "key": "xxx",
+      "numberOfRooms": 1,
       "paxPerRoom": 2,
-      "roomName": "DBL STANDART",
-      "requestPaymentData": true
+      "ages": [],
+      "options": [
+        {
+          "roomId": "DBL",
+          "roomName": "Habitación doble",
+          "roomDescription": "Amber Farrell",
+          "image": "https://x.cdrst.com/foto/hotel-sf/fd1/medianaresp/hotel-los-delfines-servicios-5502a1d.jpg",
+          "prices": [
+            {
+              "key": "My0yLTIwMTkwODEzLTIwMTkwODIwLTItMi0yODgtNTItMS0yLTAt",
+              "boardBasisId": "BB",
+              "boardBasisName": "Alojamiento y desayuno",
+              "rateClass": "",
+              "retailPrice": {
+                "currencyIsoCode": "EUR",
+                "value": 1254.96
+              },
+              "netPrice": null,
+              "commission": null,
+              "paymentLines": [],
+              "offer": false,
+              "offerText": "",
+              "onRequest": false,
+              "onRequestText": "",
+              "nonRefundable": false
+            }
+          ],
+          "allotment": 3
+        }
+      ]
     }
-  ],
-  "paymentLines": []
+  ]
 }
 
 ```
@@ -248,7 +168,7 @@ Sample request:
 
 POST:  
 
-curl -X POST -H 'Content-Type': 'application/json;charset=UTF-8' -H "Accept: application/json" -d "keys=5454646546542ECXSAEWUOIDWOEIDGWEDBWIED732732E" http://test.easytravelapi.com/rest/yourauthtoken/hotel/pricedetails
+curl 'https://test.easytravelapi.com/rest/yourauthtoken/hotel/pricedetails' -H 'Content-Type: application/json;charset=UTF-8' --data-binary '{"language":"es","ratekeys":"My0yLTIwMTkwODEzLTIwMTkwODIwLTItMi0yODgtNTItMS0yLTAt","coupon":null}' --compressed
 
 
 Sample response:
@@ -257,126 +177,42 @@ Sample response:
 
 {
   "statusCode": 200,
-  "msg": "Price details",
-  "systemTime": "2018-09-17T13:27:03.701",
-  "status": null,
-  "prices": [
-    {
-      "id": null,
-      "description": null,
-      "retailPrice": {
-        "currencyIsoCode": "EUR",
-        "value": 1500.32
-      },
-      "commission": {
-        "currencyIsoCode": "EUR",
-        "value": 250.31
-      },
-      "netPrice": {
-        "currencyIsoCode": "EUR",
-        "value": 1250.01
-      },
-      "type": "AT_WEB"
-    }
-  ],
-  "availableServices": [
-    {
-      "id": "deiuwed8ewud890u23",
-      "description": "Continental Buffet",
-      "paymentLines": [
-        {
-          "paymentMethod": "WEB",
-          "date": 20180601,
-          "amount": {
-            "currencyIsoCode": "EUR",
-            "value": 30.45
-          }
-        }
-      ],
-      "retailPrice": {
-        "currencyIsoCode": "EUR",
-        "value": 30.45
-      },
-      "commission": {
-        "currencyIsoCode": "EUR",
-        "value": 5.0
-      },
-      "netPrice": {
-        "currencyIsoCode": "EUR",
-        "value": 25.45
-      }
+  "msg": "Price details. It consumed 9 ms in the server.",
+  "systemTime": "2019-06-21T11:51:02.318",
+  "status": "OK",
+  "total": {
+    "retailPrice": {
+      "currencyIsoCode": "EUR",
+      "value": 1254.96
     },
-    {
-      "id": "deiuwed8ewud890u23",
-      "description": "Spa",
-      "paymentLines": [
-        {
-          "paymentMethod": "WEB",
-          "date": 20180601,
-          "amount": {
-            "currencyIsoCode": "EUR",
-            "value": 130.45
-          }
-        }
-      ],
-      "retailPrice": {
-        "currencyIsoCode": "EUR",
-        "value": 130.45
-      },
-      "commission": {
-        "currencyIsoCode": "EUR",
-        "value": 15.0
-      },
-      "netPrice": {
-        "currencyIsoCode": "EUR",
-        "value": 215.45
-      }
-    }
-  ],
-  "cancellationCosts": [
-    {
-      "retail": null,
-      "commission": null,
-      "net": {
-        "currencyIsoCode": "EUR",
-        "value": 250.32
-      },
-      "gmttime": "2018-06-05T12:00:00"
-    },
-    {
-      "retail": null,
-      "commission": null,
-      "net": {
-        "currencyIsoCode": "EUR",
-        "value": 400.0
-      },
-      "gmttime": "2018-07-01T12:00:00"
-    }
-  ],
+    "netPrice": null,
+    "commission": null,
+    "offerText": null,
+    "beforeOfferPrice": null,
+    "offer": false
+  },
+  "prices": [],
+  "availableServices": [],
+  "cancellationCosts": [],
   "remarks": [
     {
-      "type": "IMPORTANT",
-      "text": "This service must be paid in 24 hors. Otherwise it will be automatically cancelled and you may loose your rooms."
-    },
-    {
       "type": "WARNING",
-      "text": "You will have to pay 3 euros per pax and night for the Ecotasa local tax in any hotel at Illes Balears."
-    },
-    {
-      "type": "INFO",
-      "text": "Reception closed at night hours."
+      "text": "Esto es una reserva de prueba"
     }
   ],
   "rateKeys": [
     {
-      "key": "xxx",
+      "key": "My0yLTIwMTkwODEzLTIwMTkwODIwLTItMi0yODgtNTItMS0yLTAt",
       "paxPerRoom": 2,
-      "roomName": "DBL STANDART",
-      "requestPaymentData": true
+      "roomName": "Habitación doble",
+      "requestPaymentData": false
     }
   ],
-  "paymentLines": []
+  "paymentLines": [],
+  "couponMsg": ""
 }
+
+
 ```
 
 # Step 4
@@ -389,28 +225,24 @@ You will be able to use the booking id to later cancel the booking if needed.
 
 Sample request:
 
-PUT http://test.easytravelapi.com/rest/yourauthtoken/hotel/booking
-
-Request body:
-
-```json
-{
-  "key": "hewudhwe87we89dew8d7we8f",
-  "bookingReference": "563221",
-  "leadName": "MR TEST",
-  "commentsToProvider": "PLEASE SEE VIEW ROOM",
-  "privateComments": "--"
-}
-```
+curl 'https://test.easytravelapi.com/rest/yourauthtoken/hotel/booking' -X PUT -H 'Content-Type: application/json;charset=UTF-8' --data-binary $'{"language":"es","rateKeys":[{"occupancy":[{"name":"Miguel","surname":"Perez Colom","age":null,"type":null},{"name":null,"surname":null,"age":null,"type":null}],"roomId":1,"rateKey":"My0yLTIwMTkwODEzLTIwMTkwODIwLTItMi0yODgtNTItMS0yLTAt","roomName":"Habitacion doble","requestPaymentData":false}],"bookingReference":"190621125250","captchaToken":"03AOLTBLQOEATGr9or3JO24cFCb1_p6FB31Um12U5yGiTCuMeTMs8yZmsJ0mZj0YMimstBJuaJhpkb60ihfV6No7iEwnECtLVxl6xmuEOFZljS4q3fmKDQuNsAxVCTfKjjS4ZW_mGjzLbd8zL-7Ks3OGnAWoJse9h5sIiLAYM2kYtTcr6W8sRw2pWuuoREOTn_6BDBAgr8m44CsqSyPnwsbyMwTctxiCw5JHimV_OVVwgL9ob8l2qj7azNPl0q1qLSDkLYWpPs6oo2_GFmND_ugs23bkXxgE5BZSpi3BfKdCJYCoeHEUc5v12o5pU5IesLYzRqxRQCJhWewQ8GjBGbR0EowO38tXke9Q","leadName":"Miguel Perez Colom","commentsToProvider":"wefd","privateComments":"","services":[],"email":"miguelperezcolom@gmail.com"}' --compressed
 
 Response:
 
 ```json
+
 {
   "statusCode": 200,
   "msg": "Booking confirmed ok",
-  "systemTime": "2017-09-19T14:34:46.172",
-  "bookingId": "5643135431"
+  "systemTime": "2019-06-21T12:57:05.352",
+  "bookingId": "5643135431",
+  "availableServices": [
+    "traslado",
+    "excursion"
+  ],
+  "paymentUrl": "https://www.paypal.com"
 }
+
+
 ```
 
