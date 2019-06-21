@@ -14,7 +14,7 @@ And this is the sequence diagram for the hotel booking process:
 
 # Step 1
 
-First you ask for available hotels by calling the ``/hotel/getavailable`` method. This method will return a list of available hotels according to your request (resort, dates and occupation).
+First you ask for available hotels by calling the ``/hotel/available`` method. This method will return a list of available hotels according to your request (resort, dates and occupation).
 
 So, for each hotel you will get te best available price for your request (dates and occupation).
 
@@ -22,7 +22,7 @@ Once you have chosen a price and got your key you will go to step 2.
 
 Sample request:
 
-GET http://test.easytravelapi.com/rest/yourauthtoken/hotel/available?resorts=PMI&checkin=20180601&checkout=20180615&occupancies=1x4-4-8&occupancies=1x2
+GET https://test.easytravelapi.com/rest/yourauthtoken/hotel/available?language=es&resorts=cou-ES&checkin=20190813&checkout=20190820&occupancies=1x2
 
 Response:
 
@@ -30,111 +30,65 @@ Response:
 
 {
   "statusCode": 200,
-  "msg": "215 hotels returned. It consumed 34 ms in the server.",
-  "systemTime": "2017-09-19T14:01:14.663",
+  "msg": "124 hotels returned. It consumed 150 ms in the server. Stats took 1 ms.",
+  "systemTime": "2019-06-21T11:25:41.245",
   "hotels": [
     {
-      "hotelId": "hot_0",
-      "hotelName": "Hotel Java 0",
-      "hotelCategoryId": "4s",
-      "hotelCategoryName": "****",
-      "longitude": "2.629556",
-      "latitude": "39.6359261",
-      "options": [
-        {
-          "distribution": [
-            {
-              "numberOfRooms": 1,
-              "paxPerRoom": 2,
-              "ages": null,
-              "roomId": "DBL",
-              "roomName": "Double Room",
-              "prices": [
-                {
-                  "key": "5454646546542ECXSAEWUOIDWOEIDGWEDBWIED732732E",
-                  "boardBasisId": "HB",
-                  "boardBasisName": "Half board",
-                  "retailPrice": null,
-                  "netPrice": {
-                    "currencyIsoCode": "EUR",
-                    "value": 200.35
-                  },
-                  "commission": null,
-                  "offer": false,
-                  "offerText": null,
-                  "onRequest": false,
-                  "onRequestText": null,
-                  "nonRefundable": false
-                },
-                {
-                  "key": "87893723idcyw8723879NKHDKBQEWBDEQW92394023DWFEW",
-                  "boardBasisId": "FB",
-                  "boardBasisName": "Full board",
-                  "retailPrice": null,
-                  "netPrice": {
-                    "currencyIsoCode": "EUR",
-                    "value": 500.15
-                  },
-                  "commission": null,
-                  "offer": true,
-                  "offerText": "SPECIAL OFFER -30%",
-                  "onRequest": false,
-                  "onRequestText": null,
-                  "nonRefundable": true
-                }
-              ]
-            }
-          ]
+      "hotelId": "hot-2",
+      "hotelName": "Hotel Palas Atenea",
+      "hotelCategoryId": "**",
+      "hotelCategoryName": "2 estrellas",
+      "stars": 2,
+      "keys": 0,
+      "longitude": "0.212456455",
+      "latitude": "15.454564654",
+      "bestDeal": {
+        "retailPrice": {
+          "currencyIsoCode": "EUR",
+          "value": 1254.96
         },
-        {
-          "distribution": [
-            {
-              "numberOfRooms": 1,
-              "paxPerRoom": 2,
-              "ages": null,
-              "roomId": "SUI",
-              "roomName": "Suite",
-              "prices": [
-                {
-                  "key": "IGE7FT8473RG324RGBWDEGFL3WGF817FIUERQFVLEFQLFBLFY7747",
-                  "boardBasisId": "HB",
-                  "boardBasisName": "Half board",
-                  "retailPrice": null,
-                  "netPrice": {
-                    "currencyIsoCode": "EUR",
-                    "value": 850
-                  },
-                  "commission": null,
-                  "offer": false,
-                  "offerText": null,
-                  "onRequest": false,
-                  "onRequestText": null,
-                  "nonRefundable": false
-                },
-                {
-                  "key": "WIYUFGLIWEFWIWHWWWEHQEURFPEY9Y4Q33HF9P9FH934HFH3F9ÑFRERF",
-                  "boardBasisId": "FB",
-                  "boardBasisName": "Full board",
-                  "retailPrice": null,
-                  "netPrice": {
-                    "currencyIsoCode": "EUR",
-                    "value": 1240.2
-                  },
-                  "commission": null,
-                  "offer": false,
-                  "offerText": null,
-                  "onRequest": false,
-                  "onRequestText": null,
-                  "nonRefundable": false
-                }
-              ]
-            }
-          ]
-        }
-      ]
+        "netPrice": null,
+        "commission": null,
+        "offerText": null,
+        "beforeOfferPrice": null,
+        "offer": false
+      },
+      "address": "Alyson Rich, Palma de Mallorca, Majorca - Spain",
+      "mainImage": "https://x.cdrst.com/foto/hotel-sf/fd1/medianaresp/hotel-los-delfines-servicios-5502a1d.jpg",
+      "hotelKey": null
+    },
+    ...
+    {
+      "hotelId": "hot-124",
+      "hotelName": "Hotel Doña Blanca",
+      "hotelCategoryId": "**",
+      "hotelCategoryName": "2 estrellas",
+      "stars": 2,
+      "keys": 0,
+      "longitude": "0.212456455",
+      "latitude": "15.454564654",
+      "bestDeal": {
+        "retailPrice": {
+          "currencyIsoCode": "EUR",
+          "value": 8470.8
+        },
+        "netPrice": null,
+        "commission": null,
+        "offerText": null,
+        "beforeOfferPrice": null,
+        "offer": false
+      },
+      "address": "Arline Herrera, Jerez De La Frontera, Mainland - Spain",
+      "mainImage": "https://x.cdrst.com/foto/hotel-sf/fd1/medianaresp/hotel-los-delfines-servicios-5502a1d.jpg",
+      "hotelKey": null
     }
-  ]
+  ],
+  "labels": [],
+  "minPrice": 132,
+  "maxPrice": 11997.24
 }
+
+
 ```
 
 # Step 2
@@ -147,7 +101,7 @@ Sample request:
 
 POST
 
-curl -X POST -H 'Content-Type': 'application/json;charset=UTF-8' -H "Accept: application/json" -d "keys=5454646546542ECXSAEWUOIDWOEIDGWEDBWIED732732E" http://test.easytravelapi.com/rest/yourauthtoken/hotel/pricedetails
+curl 'https://test.easytravelapi.com/rest/yourauthtoken/hotel/rates' -H 'Accept: application/json, text/plain, */*' -H 'Content-Type: application/json' --data-binary '{"hotelId":"hot-2","checkin":"20190813","checkout":"20190820","occupancies":"1x2","language":"es"}' --compressed
 
 Sample response:
 
