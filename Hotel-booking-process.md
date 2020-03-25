@@ -29,63 +29,75 @@ Response:
 ```json
 
 {
-  "statusCode": 200,
-  "msg": "124 hotels returned. It consumed 150 ms in the server. Stats took 1 ms.",
-  "systemTime": "2019-06-21T11:25:41.245",
-  "hotels": [
-    {
-      "hotelId": "hot-2",
-      "hotelName": "Hotel Palas Atenea",
-      "hotelCategoryId": "**",
-      "hotelCategoryName": "2 estrellas",
-      "stars": 2,
-      "keys": 0,
-      "longitude": "0.212456455",
-      "latitude": "15.454564654",
-      "bestDeal": {
-        "retailPrice": {
-          "currencyIsoCode": "EUR",
-          "value": 1254.96
-        },
-        "netPrice": null,
-        "commission": null,
-        "offerText": null,
-        "beforeOfferPrice": null,
-        "offer": false
+   "statusCode":200,
+   "msg":"215 hotels returned. It took 34 ms in the server.",
+   "systemTime":"2020-03-25T11:44:04.56358",
+   "hotels":[
+      {
+         "hotelId":"hot_0",
+         "hotelName":"Hotel Java 0",
+         "hotelCategoryId":"4s",
+         "hotelCategoryName":"****",
+         "stars":0,
+         "keys":0,
+         "longitude":"2.60556",
+         "latitude":"39.6059261",
+         "bestDeal":{
+            "retail":{
+               "currencyIsoCode":"EUR",
+               "value":1.0
+            },
+            "net":null,
+            "offer":true,
+            "offerText":"30% Descuento al contratar mas de 3 días en temporada baja, habitación doble",
+            "beforeOffer":{
+               "currencyIsoCode":"EUR",
+               "value":102.0
+            }
+         },
+         "address":"Avda. principal nª 5, Palma, España",
+         "mainImage":"https://hi-cdn.t-rp.co.uk/images/hotels/225146/0?width=870&height=480&crop=false"
       },
-      "address": "Alyson Rich, Palma de Mallorca, Majorca - Spain",
-      "mainImage": "https://x.cdrst.com/foto/hotel-sf/fd1/medianaresp/hotel-los-delfines-servicios-5502a1d.jpg",
-      "hotelKey": null
-    },
-    ...
-    {
-      "hotelId": "hot-124",
-      "hotelName": "Hotel Doña Blanca",
-      "hotelCategoryId": "**",
-      "hotelCategoryName": "2 estrellas",
-      "stars": 2,
-      "keys": 0,
-      "longitude": "0.212456455",
-      "latitude": "15.454564654",
-      "bestDeal": {
-        "retailPrice": {
-          "currencyIsoCode": "EUR",
-          "value": 8470.8
-        },
-        "netPrice": null,
-        "commission": null,
-        "offerText": null,
-        "beforeOfferPrice": null,
-        "offer": false
+   ...
+      {
+         "hotelId":"hot_214",
+         "hotelName":"Hotel Go 214",
+         "hotelCategoryId":"4s",
+         "hotelCategoryName":"****",
+         "stars":0,
+         "keys":0,
+         "longitude":"2.64556",
+         "latitude":"39.6459261",
+         "bestDeal":{
+            "retail":{
+               "currencyIsoCode":"EUR",
+               "value":5.0
+            },
+            "net":null,
+            "offer":false,
+            "offerText":null,
+            "beforeOffer":null
+         },
+         "address":"Avda. principal nª 5, Palma, España",
+         "mainImage":"https://hi-cdn.t-rp.co.uk/images/hotels/225146/7?width=870&height=480&crop=false"
+      }
+   ],
+   "labels":[
+      {
+         "id":"1",
+         "name":"Playa"
       },
-      "address": "Arline Herrera, Jerez De La Frontera, Mainland - Spain",
-      "mainImage": "https://x.cdrst.com/foto/hotel-sf/fd1/medianaresp/hotel-los-delfines-servicios-5502a1d.jpg",
-      "hotelKey": null
-    }
-  ],
-  "labels": [],
-  "minPrice": 132,
-  "maxPrice": 11997.24
+      {
+         "id":"2",
+         "name":"Montaña"
+      },
+      {
+         "id":"3",
+         "name":"Gran Lujo"
+      }
+   ],
+   "minPrice":1.0,
+   "maxPrice":1000.0
 }
 
 
