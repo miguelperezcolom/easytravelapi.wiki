@@ -114,7 +114,15 @@ Sample request:
 POST
 
 
-curl 'https://test.easytravelapi.com/rest/yourauthtoken/hotel/rates' -H 'Content-Type: application/json' --data-binary '{"hotelId":"hot-2","checkin":"20190813","checkout":"20190820","occupancies":"1x2","language":"es"}' --compressed
+curl --location --request POST 'https://test.easytravelapi.com/rest/yourauthtoken/hotel/rates' \
+--header 'Content-Type: application/json' \
+--data '{
+    "language": "es",
+    "hotelId": "hot-23",
+    "checkin": 20200103,
+    "checkout": 20200108,
+    "occupancies": "1x2-11"
+}'
 
 
 Sample response:
@@ -123,46 +131,183 @@ Sample response:
 ```json
 
 {
-  "statusCode": 200,
-  "msg": "1 rates returned. It consumed 3 ms in the server. Stats took 0 ms.",
-  "systemTime": "2019-06-21T11:27:51.617",
-  "newHotelkey": null,
-  "rates": [
-    {
-      "numberOfRooms": 1,
-      "paxPerRoom": 2,
-      "ages": [],
-      "options": [
+    "statusCode": 200,
+    "msg": "4 rates returned. It took 15 ms in the server.",
+    "systemTime": "2020-03-25T14:42:54.993173",
+    "rates": [
         {
-          "roomId": "DBL",
-          "roomName": "Habitación doble",
-          "roomDescription": "Amber Farrell",
-          "image": "https://x.cdrst.com/foto/hotel-sf/fd1/medianaresp/hotel-los-delfines-servicios-5502a1d.jpg",
-          "prices": [
-            {
-              "key": "My0yLTIwMTkwODEzLTIwMTkwODIwLTItMi0yODgtNTItMS0yLTAt",
-              "boardBasisId": "BB",
-              "boardBasisName": "Alojamiento y desayuno",
-              "rateClass": "",
-              "retailPrice": {
-                "currencyIsoCode": "EUR",
-                "value": 1254.96
-              },
-              "netPrice": null,
-              "commission": null,
-              "paymentLines": [],
-              "offer": false,
-              "offerText": "",
-              "onRequest": false,
-              "onRequestText": "",
-              "nonRefundable": false
-            }
-          ],
-          "allotment": 3
+            "numberOfRooms": 1,
+            "paxPerRoom": 2,
+            "ages": null,
+            "options": [
+                {
+                    "roomId": "DBL",
+                    "roomName": "Double Room",
+                    "roomDescription": "habitacion doble, cama de matrimonio vistas al mar, tv, wifi, mini-bar",
+                    "image": "https://hi-cdn.t-rp.co.uk/images/hotels/225146/1?width=870&height=480&crop=false",
+                    "prices": [
+                        {
+                            "boardBasisId": "HB",
+                            "boardBasisName": "Half board",
+                            "retailPrice": {
+                                "currencyIsoCode": "EUR",
+                                "value": 200.35
+                            },
+                            "netPrice": null,
+                            "offer": false,
+                            "offerText": null,
+                            "onRequest": false,
+                            "onRequestText": null,
+                            "nonRefundable": false,
+                            "rateId": "5454646546542ECXSAEWUOIDWOEIDGWEDBWIED732732A"
+                        },
+                        {
+                            "boardBasisId": "FB",
+                            "boardBasisName": "Full board",
+                            "retailPrice": {
+                                "currencyIsoCode": "EUR",
+                                "value": 500.15
+                            },
+                            "netPrice": null,
+                            "offer": true,
+                            "offerText": "SPECIAL OFFER -30%",
+                            "onRequest": false,
+                            "onRequestText": null,
+                            "nonRefundable": true,
+                            "rateId": "87893723idcyw8723879NKHDKBQEWBDEQW92394023DWFEW"
+                        }
+                    ],
+                    "allotment": 3
+                },
+                {
+                    "roomId": "SUI",
+                    "roomName": "Suite",
+                    "roomDescription": "habitacion Suite, cama king size,balcón privado vistas al mar, tv, wifi, mini-bar, jacuzzi en baño",
+                    "image": "https://hi-cdn.t-rp.co.uk/images/hotels/225146/2?width=870&height=480&crop=false",
+                    "prices": [
+                        {
+                            "boardBasisId": "HB",
+                            "boardBasisName": "Half board",
+                            "retailPrice": {
+                                "currencyIsoCode": "EUR",
+                                "value": 230.35
+                            },
+                            "netPrice": null,
+                            "offer": false,
+                            "offerText": null,
+                            "onRequest": false,
+                            "onRequestText": null,
+                            "nonRefundable": false,
+                            "rateId": "5454646546542ECXSAEWUOIDWOEIDGWEDBWIED732732E"
+                        },
+                        {
+                            "boardBasisId": "FB",
+                            "boardBasisName": "Full board",
+                            "retailPrice": {
+                                "currencyIsoCode": "EUR",
+                                "value": 610.15
+                            },
+                            "netPrice": null,
+                            "offer": true,
+                            "offerText": "SPECIAL OFFER -30%",
+                            "onRequest": true,
+                            "onRequestText": "This option must be confirmed by hotel",
+                            "nonRefundable": true,
+                            "rateId": "87893723idcyw8723879NKHDKBQEWBDEQW92394023DWFET"
+                        }
+                    ],
+                    "allotment": 0
+                }
+            ]
+        },
+        {
+            "numberOfRooms": 1,
+            "paxPerRoom": 2,
+            "ages": [
+                4
+            ],
+            "options": [
+                {
+                    "roomId": "DBL",
+                    "roomName": "Double Room",
+                    "roomDescription": "habitacion doble, cama de matrimonio vistas al mar, tv, wifi, mini-bar",
+                    "image": "https://hi-cdn.t-rp.co.uk/images/hotels/225146/1?width=870&height=480&crop=false",
+                    "prices": [
+                        {
+                            "boardBasisId": "HB",
+                            "boardBasisName": "Half board",
+                            "retailPrice": {
+                                "currencyIsoCode": "EUR",
+                                "value": 260.35
+                            },
+                            "netPrice": null,
+                            "offer": false,
+                            "offerText": null,
+                            "onRequest": false,
+                            "onRequestText": null,
+                            "nonRefundable": false,
+                            "rateId": "5454646546542ECXSAEWUOIDWOEIDGWEDBWIED7327321"
+                        },
+                        {
+                            "boardBasisId": "FB",
+                            "boardBasisName": "Full board",
+                            "retailPrice": {
+                                "currencyIsoCode": "EUR",
+                                "value": 570.15
+                            },
+                            "netPrice": null,
+                            "offer": true,
+                            "offerText": "SPECIAL OFFER -30%",
+                            "onRequest": false,
+                            "onRequestText": null,
+                            "nonRefundable": true,
+                            "rateId": "87893723idcyw8723879NKHDKBQEWBDEQW92394023DWFE2"
+                        }
+                    ],
+                    "allotment": 5
+                },
+                {
+                    "roomId": "SUI",
+                    "roomName": "Suite",
+                    "roomDescription": "habitacion Suite, cama king size,balcón privado vistas al mar, tv, wifi, mini-bar, jacuzzi en baño",
+                    "image": "https://hi-cdn.t-rp.co.uk/images/hotels/225146/2?width=870&height=480&crop=false",
+                    "prices": [
+                        {
+                            "boardBasisId": "HB",
+                            "boardBasisName": "Half board",
+                            "retailPrice": {
+                                "currencyIsoCode": "EUR",
+                                "value": 320.35
+                            },
+                            "netPrice": null,
+                            "offer": false,
+                            "offerText": null,
+                            "onRequest": false,
+                            "onRequestText": null,
+                            "nonRefundable": false,
+                            "rateId": "5454646546542ECXSAEWUOIDWOEIDGWEDBWIED7327323"
+                        },
+                        {
+                            "boardBasisId": "FB",
+                            "boardBasisName": "Full board",
+                            "retailPrice": {
+                                "currencyIsoCode": "EUR",
+                                "value": 1020.15
+                            },
+                            "netPrice": null,
+                            "offer": true,
+                            "offerText": "SPECIAL OFFER -30%",
+                            "onRequest": false,
+                            "onRequestText": null,
+                            "nonRefundable": true,
+                            "rateId": "87893723idcyw8723879NKHDKBQEWBDEQW92394023DWFE4"
+                        }
+                    ],
+                    "allotment": 10
+                }
+            ]
         }
-      ]
-    }
-  ]
+    ]
 }
 
 ```
