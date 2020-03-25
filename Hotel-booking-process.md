@@ -346,24 +346,24 @@ Sample response:
 
 # Step 4
 
-In order to confirm the booking you will call the ``/hotel/confirm`` method and you will pass the price ``key`` that we got at the availability step and that we have already used to get the extra info and some more parameters like the lead name and client comments for the hotel.
+In order to confirm the booking you will call the ``/hotel/booking`` method and you will pass the same parameters as you did to get the price details and some more parameters like the lead name and client comments for the hotel.
 
-The ``/hotel/confirm`` method will return a booking id.
+The ``/hotel/booking`` method will return a booking id and a file id.
 
-You will be able to use the booking id to later cancel the booking if needed.
+You will be able to use the booking id or the file id to later cancel the booking if needed.
 
 Sample request:
 
 curl --location --request PUT 'https://test.easytravelapi.com/rest/hereyourauthtoken/hotel/booking' \
 --header 'Content-Type: application/json' \
---data '{
+--data-raw '{
     "language": "es",
     "hotelId": "hot-23",
     "checkin": 20200103,
     "checkout": 20200107,
     "stays": [
         {
-            "occupancies": "1x2",
+            "occupancies": "1x2-11",
             "roomId": "DBL",
             "boardId": "HB",
             "rateId": "465646464",
