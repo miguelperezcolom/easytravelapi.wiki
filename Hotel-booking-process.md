@@ -4,7 +4,7 @@ The hotel booking process is a 4 steps task.
 
 This is the use case diagram for the hotel booking process:
 
-![sequence diagram for the hotel booking process](https://github.com/miguelperezcolom/easytravelapi/raw/master/doc/images/hotel-usecase-1.png)
+![sequence diagram for the hotel booking process](https://github.com/miguelperezcolom/easytravelapi/raw/master/doc/images/hotel-usecase-2.png)
 
 And this is the sequence diagram for the hotel booking process:
 
