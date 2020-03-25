@@ -354,19 +354,61 @@ You will be able to use the booking id to later cancel the booking if needed.
 
 Sample request:
 
-curl 'https://test.easytravelapi.com/rest/yourauthtoken/hotel/booking' -X PUT -H 'Content-Type: application/json;charset=UTF-8' --data-binary $'{"language":"es","rateKeys":[{"occupancy":[{"name":"Miguel","surname":"Perez Colom","age":null,"type":null},{"name":null,"surname":null,"age":null,"type":null}],"roomId":1,"rateKey":"My0yLTIwMTkwODEzLTIwMTkwODIwLTItMi0yODgtNTItMS0yLTAt","roomName":"Habitacion doble","requestPaymentData":false}],"bookingReference":"190621125250","captchaToken":"03AOLTBLQOEATGr9or3JO24cFCb1_p6FB31Um12U5yGiTCuMeTMs8yZmsJ0mZj0YMimstBJuaJhpkb60ihfV6No7iEwnECtLVxl6xmuEOFZljS4q3fmKDQuNsAxVCTfKjjS4ZW_mGjzLbd8zL-7Ks3OGnAWoJse9h5sIiLAYM2kYtTcr6W8sRw2pWuuoREOTn_6BDBAgr8m44CsqSyPnwsbyMwTctxiCw5JHimV_OVVwgL9ob8l2qj7azNPl0q1qLSDkLYWpPs6oo2_GFmND_ugs23bkXxgE5BZSpi3BfKdCJYCoeHEUc5v12o5pU5IesLYzRqxRQCJhWewQ8GjBGbR0EowO38tXke9Q","leadName":"Miguel Perez Colom","commentsToProvider":"wefd","privateComments":"","services":[],"email":"miguelperezcolom@gmail.com"}' --compressed
+curl --location --request PUT 'https://test.easytravelapi.com/rest/hereyourauthtoken/hotel/booking' \
+--header 'Content-Type: application/json' \
+--data '{
+    "language": "es",
+    "hotelId": "hot-23",
+    "checkin": 20200103,
+    "checkout": 20200107,
+    "stays": [
+        {
+            "occupancies": "1x2",
+            "roomId": "DBL",
+            "boardId": "HB",
+            "rateId": "465646464",
+            "supplements": "23432#2;12313#1",
+            "pax": [
+                {
+                    "firstName": "Antonia",
+                    "surname": "Galmés",
+                    "age": 44,
+                    "type": "AD"
+                },
+                {
+                    "firstName": "Mateu",
+                    "surname": "Pérez",
+                    "age": 11,
+                    "type": "CH"
+                }
+            ]
+        }
+    ],
+    "promoCode": "PROMO2313",
+    "bookingReference": "HERE MY REFERENCE",
+    "leadName": "Antonia Galmés",
+    "email": "antonia@gmail.com",
+    "commentsToProvider": "Sea view room, please",
+    "privateComments": "",
+    "captchaToken": "",
+    "mailingUnwanted": false
+}'
 
 Response:
 
 ```json
 
 {
-  "statusCode": 200,
-  "msg": "Booking confirmed with id 209. It consumed 954 ms in the server.",
-  "systemTime": "2019-06-21T12:52:50.822",
-  "bookingId": "209",
-  "availableServices": null,
-  "paymentUrl": "<form name=f action='https://sis-t.redsys.es:25443/sis/realizarPago' method='post'><input type='hidden' name=Ds_SignatureVersion value='HMAC_SHA256_V1' /><input type='hidden' name=Ds_MerchantParameters value='eyJEU19NRVJDSEFOVF9VUkxLTyI6Imh0dHBzOi8vc2FuYm94MS5xdW90cmF2ZWwuZXUvdHB2L2tvIiwiRFNfTUVSQ0hBTlRfVFJBTlNBQ1RJT05UWVBFIjoiMCIsIkRTX01FUkNIQU5UX0NVUlJFTkNZIjoiOTc4IiwiRFNfTUVSQ0hBTlRfTUVSQ0hBTlRDT0RFIjoiMDc5MTk0NjQzIiwiRFNfTUVSQ0hBTlRfVEVSTUlOQUwiOiIwMDMiLCJEU19NRVJDSEFOVF9VUkxPSyI6Imh0dHBzOi8vc2FuYm94MS5xdW90cmF2ZWwuZXUvdHB2L29rIiwiRFNfTUVSQ0hBTlRfTUVSQ0hBTlRVUkwiOiJodHRwczovL3NhbmJveDEucXVvdHJhdmVsLmV1L3Rwdi9ub3RpZmljYWNpb24vNzciLCJEU19NRVJDSEFOVF9BTU9VTlQiOiIxMjU0OTYiLCJEU19NRVJDSEFOVF9PUkRFUiI6IjAwNzcifQ==' /><input type='hidden' name=Ds_Signature value='w/t3JuQPBPDCLZ61E5A/2OuF0R4XN9RwevGb1SzDlBQ=' /><input type='submit' class='btn btn-primary' value='PAY NOW' /></form>"
+    "statusCode": 200,
+    "msg": "Booking confirmed ok",
+    "systemTime": "2020-03-25T14:31:36.627951",
+    "bookingId": "5643135431",
+    "fileId": "546546",
+    "availableServices": [
+        "traslado",
+        "excursion"
+    ],
+    "paymentUrl": "<form name=f action='https://localhost:8080' method='post'><input type='hidden' name=amount value='100'> </form>"
 }
 
 ```
