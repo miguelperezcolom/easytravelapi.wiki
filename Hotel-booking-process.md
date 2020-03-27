@@ -502,16 +502,16 @@ Response:
 ```json
 
 {
-    "statusCode": 200,
-    "msg": "Booking confirmed ok",
-    "systemTime": "2020-03-25T14:31:36.627951",
-    "bookingId": "5643135431",
-    "fileId": "546546",
-    "availableServices": [
-        "traslado",
-        "excursion"
-    ],
-    "paymentUrl": "<form name=f action='https://localhost:8080' method='post'><input type='hidden' name=amount value='100'> </form>"
+  "statusCode": 200,
+  "msg": "Booking confirmed ok",
+  "systemTime": "2020-03-27T08:07:41.731414",
+  "bookingId": "5643135431",
+  "fileId": "5654646",
+  "availableServices": [
+    "traslado",
+    "excursion"
+  ],
+  "paymentUrl": "<form name=f action='https://localhost:8080' method='post'><input type='hidden' name=amount value='100'> </form>"
 }
 
 ```
