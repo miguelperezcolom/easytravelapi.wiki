@@ -328,9 +328,9 @@ Response:
 
 # Step 3
 
-In order to confirm the booking you will call the ``/transfer/confirm`` method and you will pass the price ``key`` that we got at the availability step and that we have already used to get the extra info and some more parameters like the lead name and client comments for the carrier.
+In order to confirm the booking you will call the ``/transfer/booking`` method and you will pass the price ``key`` that we got at the availability step and that we have already used to get the extra info and some more parameters like the lead name and client comments for the carrier.
 
-The ``/transfer/confirm`` method will return a booking id.
+The ``/transfer/booking`` method will return a booking id.
 
 You will be able to use the booking id to later cancel the booking if needed.
 
