@@ -191,40 +191,136 @@ Response:
 ```json
 {
   "statusCode": 200,
-  "msg": "Price details",
-  "systemTime": "2017-09-19T14:40:55.081",
-  "cancellationCosts": [
+  "msg": "3 transfers found. It consumed 24 ms in the server.",
+  "systemTime": "2020-03-27T08:09:25.472056",
+  "labels": [
     {
-      "retail": null,
-      "commission": null,
-      "net": {
-        "currencyIsoCode": "EUR",
-        "value": 250.32
-      },
-      "gmttime": "2018-06-05T12:00:00"
-    },
-    {
-      "retail": null,
-      "commission": null,
-      "net": {
-        "currencyIsoCode": "EUR",
-        "value": 400
-      },
-      "gmttime": "2018-07-01T12:00:00"
+      "id": "1",
+      "name": "costa"
     }
   ],
-  "remarks": [
+  "minPrice": 1,
+  "maxPrice": 1000,
+  "availableTransfers": [
     {
-      "type": "IMPORTANT",
-      "text": "This service must be paid in 24 hors. Otherwise it will be automatically cancelled."
+      "key": "iwgfwe7t23ygdfywenuqlwefhwe",
+      "type": "SHUTTLE",
+      "vehicle": "Shuttle bus",
+      "description": "Shuttle transfer from PMI airport",
+      "image": "https://www.oregonexpressshuttle.com/wp-content/uploads/2017/05/DSC_4191.jpg",
+      "total": {
+        "currencyIsoCode": "EUR",
+        "retail": 8,
+        "net": 6.8,
+        "offer": true,
+        "offerText": "Special 30% off",
+        "beforeOffer": 58
+      },
+      "offer": false,
+      "offerText": null,
+      "onRequest": false,
+      "onRequestText": null,
+      "nonRefundable": false
     },
     {
-      "type": "WARNING",
-      "text": "You must present the voucher that you will receive by email, after payment."
+      "key": "iwgfwe7t23ygdfywenuqlwefhwe",
+      "type": "SHUTTLE",
+      "vehicle": "Shuttle bus",
+      "description": "Shuttle transfer from Palma port",
+      "image": "https://www.oregonexpressshuttle.com/wp-content/uploads/2017/05/DSC_4191.jpg",
+      "total": {
+        "currencyIsoCode": "EUR",
+        "retail": 1,
+        "net": 0.85,
+        "offer": false,
+        "offerText": null,
+        "beforeOffer": 0
+      },
+      "offer": false,
+      "offerText": null,
+      "onRequest": false,
+      "onRequestText": null,
+      "nonRefundable": false
     },
     {
-      "type": "INFO",
-      "text": "Have a nice day"
+      "key": "iwgfwe7t23ygdfywenuqlweedewfhwe",
+      "type": "PRIVATE",
+      "vehicle": "TAXI 1-4",
+      "description": "Private taxi from PMI airport",
+      "image": "https://www.aeropuertomadrid-barajas.com/images/madrid-taxi.jpg",
+      "total": {
+        "currencyIsoCode": "EUR",
+        "retail": 3,
+        "net": 2.55,
+        "offer": false,
+        "offerText": null,
+        "beforeOffer": 0
+      },
+      "offer": false,
+      "offerText": null,
+      "onRequest": false,
+      "onRequestText": null,
+      "nonRefundable": false
+    },
+    {
+      "key": "iwgfwe7t23ygdfywenuqlweedewfhwe",
+      "type": "PRIVATE",
+      "vehicle": "TAXI 1-4",
+      "description": "Private taxi from Palma port",
+      "image": "https://www.aeropuertomadrid-barajas.com/images/madrid-taxi.jpg",
+      "total": {
+        "currencyIsoCode": "EUR",
+        "retail": 6,
+        "net": 5.1,
+        "offer": false,
+        "offerText": null,
+        "beforeOffer": 0
+      },
+      "offer": false,
+      "offerText": null,
+      "onRequest": false,
+      "onRequestText": null,
+      "nonRefundable": false
+    },
+    {
+      "key": "egfoerf8etrf834b34f6",
+      "type": "LUXURY",
+      "vehicle": "MB1-4",
+      "description": "Mercedes Benz limousine w/chofer from PMI airport",
+      "image": "https://caranddriver.ru/wp-content/uploads/2017/03/Mercedes-Benz-V-Class-0-800x445.jpg",
+      "total": {
+        "currencyIsoCode": "EUR",
+        "retail": 3,
+        "net": 2.55,
+        "offer": false,
+        "offerText": null,
+        "beforeOffer": 0
+      },
+      "offer": false,
+      "offerText": null,
+      "onRequest": false,
+      "onRequestText": null,
+      "nonRefundable": false
+    },
+    {
+      "key": "egfoerf8etrf834b34f6",
+      "type": "LUXURY",
+      "vehicle": "MB1-4",
+      "description": "Mercedes Benz limousine w/chofer from Palma port",
+      "image": "https://caranddriver.ru/wp-content/uploads/2017/03/Mercedes-Benz-V-Class-0-800x445.jpg",
+      "total": {
+        "currencyIsoCode": "EUR",
+        "retail": 8,
+        "net": 6.8,
+        "offer": false,
+        "offerText": null,
+        "beforeOffer": 0
+      },
+      "offer": false,
+      "offerText": null,
+      "onRequest": false,
+      "onRequestText": null,
+      "nonRefundable": false
     }
   ]
 }
