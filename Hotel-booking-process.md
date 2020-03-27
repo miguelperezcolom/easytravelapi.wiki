@@ -29,75 +29,68 @@ Response:
 ```json
 
 {
-   "statusCode":200,
-   "msg":"215 hotels returned. It took 34 ms in the server.",
-   "systemTime":"2020-03-25T11:44:04.56358",
-   "hotels":[
-      {
-         "hotelId":"hot_0",
-         "hotelName":"Hotel Java 0",
-         "hotelCategoryId":"4s",
-         "hotelCategoryName":"****",
-         "stars":0,
-         "keys":0,
-         "longitude":"2.60556",
-         "latitude":"39.6059261",
-         "bestDeal":{
-            "retail":{
-               "currencyIsoCode":"EUR",
-               "value":1.0
-            },
-            "net":null,
-            "offer":true,
-            "offerText":"30% Descuento al contratar mas de 3 días en temporada baja, habitación doble",
-            "beforeOffer":{
-               "currencyIsoCode":"EUR",
-               "value":102.0
-            }
-         },
-         "address":"Avda. principal nª 5, Palma, España",
-         "mainImage":"https://hi-cdn.t-rp.co.uk/images/hotels/225146/0?width=870&height=480&crop=false"
+  "statusCode": 200,
+  "msg": "215 hotels returned. It took 34 ms in the server.",
+  "systemTime": "2020-03-27T07:57:03.48233",
+  "hotels": [
+    {
+      "hotelId": "hot_0",
+      "hotelName": "Hotel Java 0",
+      "hotelCategoryId": "4s",
+      "hotelCategoryName": "****",
+      "stars": 0,
+      "keys": 0,
+      "longitude": "2.60556",
+      "latitude": "39.6059261",
+      "bestDeal": {
+        "currencyIsoCode": "EUR",
+        "retail": 3,
+        "net": 2.55,
+        "offer": true,
+        "offerText": "30% Descuento al contratar mas de 3 días en temporada baja, habitación doble",
+        "beforeOffer": 103
       },
-   ...
-      {
-         "hotelId":"hot_214",
-         "hotelName":"Hotel Go 214",
-         "hotelCategoryId":"4s",
-         "hotelCategoryName":"****",
-         "stars":0,
-         "keys":0,
-         "longitude":"2.64556",
-         "latitude":"39.6459261",
-         "bestDeal":{
-            "retail":{
-               "currencyIsoCode":"EUR",
-               "value":5.0
-            },
-            "net":null,
-            "offer":false,
-            "offerText":null,
-            "beforeOffer":null
-         },
-         "address":"Avda. principal nª 5, Palma, España",
-         "mainImage":"https://hi-cdn.t-rp.co.uk/images/hotels/225146/7?width=870&height=480&crop=false"
-      }
-   ],
-   "labels":[
-      {
-         "id":"1",
-         "name":"Playa"
+      "address": "Avda. principal nª 5, Palma, España",
+      "mainImage": "https://hi-cdn.t-rp.co.uk/images/hotels/225146/0?width=870&height=480&crop=false"
+    },
+...
+    {
+      "hotelId": "hot_214",
+      "hotelName": "Hotel Go 214",
+      "hotelCategoryId": "4s",
+      "hotelCategoryName": "****",
+      "stars": 0,
+      "keys": 0,
+      "longitude": "2.64556",
+      "latitude": "39.6459261",
+      "bestDeal": {
+        "currencyIsoCode": "EUR",
+        "retail": 6,
+        "net": 5.1,
+        "offer": false,
+        "offerText": null,
+        "beforeOffer": 0
       },
-      {
-         "id":"2",
-         "name":"Montaña"
-      },
-      {
-         "id":"3",
-         "name":"Gran Lujo"
-      }
-   ],
-   "minPrice":1.0,
-   "maxPrice":1000.0
+      "address": "Avda. principal nª 5, Palma, España",
+      "mainImage": "https://hi-cdn.t-rp.co.uk/images/hotels/225146/7?width=870&height=480&crop=false"
+    }
+  ],
+  "labels": [
+    {
+      "id": "1",
+      "name": "Playa"
+    },
+    {
+      "id": "2",
+      "name": "Montaña"
+    },
+    {
+      "id": "3",
+      "name": "Gran Lujo"
+    }
+  ],
+  "minPrice": 1,
+  "maxPrice": 1000
 }
 
 
