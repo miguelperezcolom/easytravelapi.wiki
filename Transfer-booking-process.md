@@ -337,24 +337,36 @@ You will be able to use the booking id to later cancel the booking if needed.
 
 Sample request:
 
-PUT http://test.easytravelapi.com/rest/yourauthtoken/transfer/booking
+```
 
-Request body:
+curl --request PUT 'https://test.easytravelapi.com/rest/hereyourtoken/transfer/booking' \
+--header 'Content-Type: application/json' \
+--data '{
+    "key": "egfoerf8etrf834b34f6",
+    "bookingReference": "YOUR REFERENCE",
+    "leadName": "Antonia Galmés",
+    "commentsToProvider": "Please keep together",
+    "privateComments": "",
+    "incomingFlightNumber": "UX2415",
+    "incomingFlightTime": 1030,
+    "incomingFlightOrigin": "MAD",
+    "outgoingFlightNumber": "IB2514",
+    "outgoingFlightTime": 2030,
+    "outgoingFlightDestination": "MAD",
+    "contactPhone": "629602088",
+    "email": "antoniagalmes@gmail.com",
+    "bike": 0,
+    "golf": 0,
+    "ski": 0,
+    "wheelchair": 0,
+    "bigLuggages": 0,
+    "captchaToken": "",
+    "language": "es",
+    "supplements": "",
+    "coupon": "PROMO23636",
+    "mailingUnwanted": false
+}'
 
-```json
-{
-  "key": "546545wedwedwed46w5ed4",
-  "bookingReference": "1234571",
-  "leadName": "MR TEST",
-  "commentsToProvider": "--",
-  "privateComments": "VIP",
-  "incomingFlightNumber": "IB1234",
-  "incomingFlightTime": 1235,
-  "incomingFlightOrigin": "London",
-  "outgoingFlightNumber": "BA4578",
-  "outgoingFlightTime": 915,
-  "outgoingFlightDestination": "Madrid"
-}
 ```
 
 Response:
@@ -365,8 +377,15 @@ Response:
 {
   "statusCode": 200,
   "msg": "Booking confirmed ok",
-  "systemTime": "2017-09-19T14:45:47.207",
-  "bookingId": "5643135431"
+  "systemTime": "2020-03-27T08:17:25.904732",
+  "bookingId": "5643135431",
+  "fileId": null,
+  "availableServices": [
+    "hotel",
+    "circuito",
+    "excursion"
+  ],
+  "paymentUrl": "<form name=f action='https://localhost:8080' method='post'><input type='hidden' name=amount value='100'> </form>"
 }
 
 ```
