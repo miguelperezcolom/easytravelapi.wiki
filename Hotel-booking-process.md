@@ -458,7 +458,7 @@ Sample request:
 ```
 curl --location --request PUT 'https://test.easytravelapi.com/rest/hereyourauthtoken/hotel/booking' \
 --header 'Content-Type: application/json' \
---data-raw '{
+--data '{
     "language": "es",
     "hotelId": "hot-23",
     "checkin": 20200103,
