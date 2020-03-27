@@ -115,7 +115,7 @@ curl --location --request POST 'https://test.easytravelapi.com/rest/yourauthtoke
     "checkin": 20200103,
     "checkout": 20200108,
     "occupancies": "1x2-11"
-}
+}'
 ```
 
 Sample response:
