@@ -192,11 +192,15 @@ Response:
 {
   "statusCode": 200,
   "msg": "Price details",
-  "systemTime": "2020-03-27T08:38:15.05002",
+  "systemTime": "2020-03-27T08:44:23.976971",
   "priceBreakdown": [
     {
       "description": "detailed price",
       "total": 1500.32
+    },
+    {
+      "description": "Coupon discount 50%",
+      "total": -750.16
     }
   ],
   "total": {
