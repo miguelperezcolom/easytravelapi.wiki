@@ -353,7 +353,7 @@ Response:
   "msg": "Booking confirmed ok",
   "systemTime": "2020-03-27T08:17:25.904732",
   "bookingId": "5643135431",
-  "fileId": null,
+  "fileId": "5465464",
   "availableServices": [
     "hotel",
     "circuito",
