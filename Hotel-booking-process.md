@@ -321,9 +321,8 @@ Sample response:
 {
   "statusCode": 200,
   "msg": "Price details",
-  "systemTime": "2020-03-27T08:04:31.887083",
+  "systemTime": "2020-03-27T08:52:11.745974",
   "status": null,
-  "currencyIsoCode": "EUR",
   "total": {
     "currencyIsoCode": null,
     "retail": 1500.64,
