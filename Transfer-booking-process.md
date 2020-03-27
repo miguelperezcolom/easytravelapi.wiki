@@ -35,19 +35,50 @@ Response:
 {
   "statusCode": 200,
   "msg": "3 transfers found. It consumed 24 ms in the server.",
-  "systemTime": "2017-09-19T14:39:47.86",
+  "systemTime": "2020-03-27T08:09:25.472056",
+  "labels": [
+    {
+      "id": "1",
+      "name": "costa"
+    }
+  ],
+  "minPrice": 1,
+  "maxPrice": 1000,
   "availableTransfers": [
     {
       "key": "iwgfwe7t23ygdfywenuqlwefhwe",
       "type": "SHUTTLE",
       "vehicle": "Shuttle bus",
-      "description": "Shuttle transfer",
-      "retailPrice": null,
-      "netPrice": {
+      "description": "Shuttle transfer from PMI airport",
+      "image": "https://www.oregonexpressshuttle.com/wp-content/uploads/2017/05/DSC_4191.jpg",
+      "total": {
         "currencyIsoCode": "EUR",
-        "value": 18.3
+        "retail": 8,
+        "net": 6.8,
+        "offer": true,
+        "offerText": "Special 30% off",
+        "beforeOffer": 58
       },
-      "commission": null,
+      "offer": false,
+      "offerText": null,
+      "onRequest": false,
+      "onRequestText": null,
+      "nonRefundable": false
+    },
+    {
+      "key": "iwgfwe7t23ygdfywenuqlwefhwe",
+      "type": "SHUTTLE",
+      "vehicle": "Shuttle bus",
+      "description": "Shuttle transfer from Palma port",
+      "image": "https://www.oregonexpressshuttle.com/wp-content/uploads/2017/05/DSC_4191.jpg",
+      "total": {
+        "currencyIsoCode": "EUR",
+        "retail": 1,
+        "net": 0.85,
+        "offer": false,
+        "offerText": null,
+        "beforeOffer": 0
+      },
       "offer": false,
       "offerText": null,
       "onRequest": false,
@@ -58,13 +89,36 @@ Response:
       "key": "iwgfwe7t23ygdfywenuqlweedewfhwe",
       "type": "PRIVATE",
       "vehicle": "TAXI 1-4",
-      "description": "Private taxi",
-      "retailPrice": null,
-      "netPrice": {
+      "description": "Private taxi from PMI airport",
+      "image": "https://www.aeropuertomadrid-barajas.com/images/madrid-taxi.jpg",
+      "total": {
         "currencyIsoCode": "EUR",
-        "value": 58
+        "retail": 3,
+        "net": 2.55,
+        "offer": false,
+        "offerText": null,
+        "beforeOffer": 0
       },
-      "commission": null,
+      "offer": false,
+      "offerText": null,
+      "onRequest": false,
+      "onRequestText": null,
+      "nonRefundable": false
+    },
+    {
+      "key": "iwgfwe7t23ygdfywenuqlweedewfhwe",
+      "type": "PRIVATE",
+      "vehicle": "TAXI 1-4",
+      "description": "Private taxi from Palma port",
+      "image": "https://www.aeropuertomadrid-barajas.com/images/madrid-taxi.jpg",
+      "total": {
+        "currencyIsoCode": "EUR",
+        "retail": 6,
+        "net": 5.1,
+        "offer": false,
+        "offerText": null,
+        "beforeOffer": 0
+      },
       "offer": false,
       "offerText": null,
       "onRequest": false,
@@ -75,13 +129,36 @@ Response:
       "key": "egfoerf8etrf834b34f6",
       "type": "LUXURY",
       "vehicle": "MB1-4",
-      "description": "Mercedes Benz limousine w/chofer",
-      "retailPrice": null,
-      "netPrice": {
+      "description": "Mercedes Benz limousine w/chofer from PMI airport",
+      "image": "https://caranddriver.ru/wp-content/uploads/2017/03/Mercedes-Benz-V-Class-0-800x445.jpg",
+      "total": {
         "currencyIsoCode": "EUR",
-        "value": 130.5
+        "retail": 3,
+        "net": 2.55,
+        "offer": false,
+        "offerText": null,
+        "beforeOffer": 0
       },
-      "commission": null,
+      "offer": false,
+      "offerText": null,
+      "onRequest": false,
+      "onRequestText": null,
+      "nonRefundable": false
+    },
+    {
+      "key": "egfoerf8etrf834b34f6",
+      "type": "LUXURY",
+      "vehicle": "MB1-4",
+      "description": "Mercedes Benz limousine w/chofer from Palma port",
+      "image": "https://caranddriver.ru/wp-content/uploads/2017/03/Mercedes-Benz-V-Class-0-800x445.jpg",
+      "total": {
+        "currencyIsoCode": "EUR",
+        "retail": 8,
+        "net": 6.8,
+        "offer": false,
+        "offerText": null,
+        "beforeOffer": 0
+      },
       "offer": false,
       "offerText": null,
       "onRequest": false,
@@ -90,6 +167,7 @@ Response:
     }
   ]
 }
+
 
 ```
 
