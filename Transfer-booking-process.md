@@ -191,138 +191,112 @@ Response:
 ```json
 {
   "statusCode": 200,
-  "msg": "3 transfers found. It consumed 24 ms in the server.",
-  "systemTime": "2020-03-27T08:09:25.472056",
-  "labels": [
+  "msg": "Price details",
+  "systemTime": "2020-03-27T08:19:34.920539",
+  "priceLines": [
     {
-      "id": "1",
-      "name": "costa"
+      "description": "detailed price",
+      "total": 1500.32
     }
   ],
-  "minPrice": 1,
-  "maxPrice": 1000,
-  "availableTransfers": [
+  "total": {
+    "currencyIsoCode": "EUR",
+    "retail": 1500.32,
+    "net": 1250.01,
+    "offer": false,
+    "offerText": null,
+    "beforeOffer": 0
+  },
+  "supplements": [
     {
-      "key": "iwgfwe7t23ygdfywenuqlwefhwe",
-      "type": "SHUTTLE",
-      "vehicle": "Shuttle bus",
-      "description": "Shuttle transfer from PMI airport",
-      "image": "https://www.oregonexpressshuttle.com/wp-content/uploads/2017/05/DSC_4191.jpg",
-      "total": {
-        "currencyIsoCode": "EUR",
-        "retail": 8,
-        "net": 6.8,
-        "offer": true,
-        "offerText": "Special 30% off",
-        "beforeOffer": 58
-      },
-      "offer": false,
-      "offerText": null,
-      "onRequest": false,
-      "onRequestText": null,
-      "nonRefundable": false
+      "id": "22",
+      "name": "buffet incluido",
+      "description": "buffet incluido durante toda la estancia, incluye desayuno, almuerzo y cena",
+      "retailPrice": 130.99,
+      "netPrice": null,
+      "priceType": "PAX"
     },
     {
-      "key": "iwgfwe7t23ygdfywenuqlwefhwe",
-      "type": "SHUTTLE",
-      "vehicle": "Shuttle bus",
-      "description": "Shuttle transfer from Palma port",
-      "image": "https://www.oregonexpressshuttle.com/wp-content/uploads/2017/05/DSC_4191.jpg",
-      "total": {
-        "currencyIsoCode": "EUR",
-        "retail": 1,
-        "net": 0.85,
-        "offer": false,
-        "offerText": null,
-        "beforeOffer": 0
-      },
-      "offer": false,
-      "offerText": null,
-      "onRequest": false,
-      "onRequestText": null,
-      "nonRefundable": false
-    },
-    {
-      "key": "iwgfwe7t23ygdfywenuqlweedewfhwe",
-      "type": "PRIVATE",
-      "vehicle": "TAXI 1-4",
-      "description": "Private taxi from PMI airport",
-      "image": "https://www.aeropuertomadrid-barajas.com/images/madrid-taxi.jpg",
-      "total": {
-        "currencyIsoCode": "EUR",
-        "retail": 3,
-        "net": 2.55,
-        "offer": false,
-        "offerText": null,
-        "beforeOffer": 0
-      },
-      "offer": false,
-      "offerText": null,
-      "onRequest": false,
-      "onRequestText": null,
-      "nonRefundable": false
-    },
-    {
-      "key": "iwgfwe7t23ygdfywenuqlweedewfhwe",
-      "type": "PRIVATE",
-      "vehicle": "TAXI 1-4",
-      "description": "Private taxi from Palma port",
-      "image": "https://www.aeropuertomadrid-barajas.com/images/madrid-taxi.jpg",
-      "total": {
-        "currencyIsoCode": "EUR",
-        "retail": 6,
-        "net": 5.1,
-        "offer": false,
-        "offerText": null,
-        "beforeOffer": 0
-      },
-      "offer": false,
-      "offerText": null,
-      "onRequest": false,
-      "onRequestText": null,
-      "nonRefundable": false
-    },
-    {
-      "key": "egfoerf8etrf834b34f6",
-      "type": "LUXURY",
-      "vehicle": "MB1-4",
-      "description": "Mercedes Benz limousine w/chofer from PMI airport",
-      "image": "https://caranddriver.ru/wp-content/uploads/2017/03/Mercedes-Benz-V-Class-0-800x445.jpg",
-      "total": {
-        "currencyIsoCode": "EUR",
-        "retail": 3,
-        "net": 2.55,
-        "offer": false,
-        "offerText": null,
-        "beforeOffer": 0
-      },
-      "offer": false,
-      "offerText": null,
-      "onRequest": false,
-      "onRequestText": null,
-      "nonRefundable": false
-    },
-    {
-      "key": "egfoerf8etrf834b34f6",
-      "type": "LUXURY",
-      "vehicle": "MB1-4",
-      "description": "Mercedes Benz limousine w/chofer from Palma port",
-      "image": "https://caranddriver.ru/wp-content/uploads/2017/03/Mercedes-Benz-V-Class-0-800x445.jpg",
-      "total": {
-        "currencyIsoCode": "EUR",
-        "retail": 8,
-        "net": 6.8,
-        "offer": false,
-        "offerText": null,
-        "beforeOffer": 0
-      },
-      "offer": false,
-      "offerText": null,
-      "onRequest": false,
-      "onRequestText": null,
-      "nonRefundable": false
+      "id": "33",
+      "name": "Paquetes extras",
+      "description": "Paquetes extras que incluyen varias ofertas de nuesstros mejores servicios",
+      "retailPrice": 350,
+      "netPrice": null,
+      "priceType": "ROOM"
     }
-  ]
+  ],
+  "arrivalInstructions": null,
+  "departureInstructions": null,
+  "paymentMethods": [
+    {
+      "key": "1",
+      "name": "Cash",
+      "currencyIsoCode": "EUR"
+    },
+    {
+      "key": "1",
+      "name": "Cash",
+      "currencyIsoCode": "USD"
+    },
+    {
+      "key": "1",
+      "name": "Cash",
+      "currencyIsoCode": "GBP"
+    },
+    {
+      "key": "1",
+      "name": "VISA",
+      "currencyIsoCode": "EUR"
+    },
+    {
+      "key": "1",
+      "name": "VISA",
+      "currencyIsoCode": "USD"
+    }
+  ],
+  "paymentLines": [
+    {
+      "paymentMethod": "WEB",
+      "date": "2018-06-01",
+      "amount": {
+        "currencyIsoCode": "EUR",
+        "value": 30.45
+      }
+    }
+  ],
+  "cancellationCosts": [
+    {
+      "retail": null,
+      "net": 250.32,
+      "gmttime": "2018-06-05T12:00:00"
+    },
+    {
+      "retail": null,
+      "net": 400,
+      "gmttime": "2018-07-01T12:00:00"
+    }
+  ],
+  "remarks": [
+    {
+      "type": "IMPORTANT",
+      "text": "Pick up at Hotel Cala Marsal reception next April 27th at 12:30. Please be puntual."
+    },
+    {
+      "type": "IMPORTANT",
+      "text": "This service must be paid in 24 hors. Otherwise it will be automatically cancelled."
+    },
+    {
+      "type": "WARNING",
+      "text": "You must present the voucher that you will receive by email, after payment."
+    },
+    {
+      "type": "INFO",
+      "text": "Have a nice day"
+    }
+  ],
+  "terms": "<span>He leído y acepto los <a href=\"http://google.es\"> terminos y condiciones de uso</a></span > ",
+  "mailingUnwantedText": null,
+  "cancellationFreeDate": null
 }
 ```
 
