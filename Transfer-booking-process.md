@@ -192,8 +192,8 @@ Response:
 {
   "statusCode": 200,
   "msg": "Price details",
-  "systemTime": "2020-03-27T08:19:34.920539",
-  "priceLines": [
+  "systemTime": "2020-03-27T08:38:15.05002",
+  "priceBreakdown": [
     {
       "description": "detailed price",
       "total": 1500.32
@@ -207,7 +207,7 @@ Response:
     "offerText": null,
     "beforeOffer": 0
   },
-  "supplements": [
+  "availableSupplements": [
     {
       "id": "22",
       "name": "buffet incluido",
@@ -227,33 +227,6 @@ Response:
   ],
   "arrivalInstructions": null,
   "departureInstructions": null,
-  "paymentMethods": [
-    {
-      "key": "1",
-      "name": "Cash",
-      "currencyIsoCode": "EUR"
-    },
-    {
-      "key": "1",
-      "name": "Cash",
-      "currencyIsoCode": "USD"
-    },
-    {
-      "key": "1",
-      "name": "Cash",
-      "currencyIsoCode": "GBP"
-    },
-    {
-      "key": "1",
-      "name": "VISA",
-      "currencyIsoCode": "EUR"
-    },
-    {
-      "key": "1",
-      "name": "VISA",
-      "currencyIsoCode": "USD"
-    }
-  ],
   "paymentLines": [
     {
       "paymentMethod": "WEB",
@@ -295,8 +268,7 @@ Response:
     }
   ],
   "terms": "<span>He leído y acepto los <a href=\"http://google.es\"> terminos y condiciones de uso</a></span > ",
-  "mailingUnwantedText": null,
-  "cancellationFreeDate": null
+  "mailingUnwantedText": null
 }
 ```
 
