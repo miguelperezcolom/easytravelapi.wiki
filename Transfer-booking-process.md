@@ -313,7 +313,7 @@ curl --request PUT 'https://test.easytravelapi.com/rest/hereyourtoken/transfer/b
     "captchaToken": "",
     "language": "es",
     "supplements": "",
-    "coupon": "PROMO23636",
+    "promoCode": "PROMO23636",
     "mailingUnwanted": false
 }'
 
