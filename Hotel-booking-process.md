@@ -303,7 +303,7 @@ curl --location --request POST 'https://test.easytravelapi.com/rest/hereyourauth
     "checkout": "20200108",
     "stays": [
         {
-            "occupancies": "1x2",
+            "occupancy": "1x2",
             "roomId": "DBL",
             "boardId": "HB",
             "rateId": "64646464445",
