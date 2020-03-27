@@ -319,145 +319,129 @@ Sample response:
 ```json
 
 {
-    "statusCode": 200,
-    "msg": "Price details",
-    "systemTime": "2020-03-25T14:26:05.097139",
-    "status": null,
-    "total": {
-        "retail": {
-            "currencyIsoCode": "EUR",
-            "value": 1500.64
+  "statusCode": 200,
+  "msg": "Price details",
+  "systemTime": "2020-03-27T08:04:31.887083",
+  "status": null,
+  "currencyIsoCode": "EUR",
+  "total": {
+    "currencyIsoCode": null,
+    "retail": 1500.64,
+    "net": 1250.01,
+    "offer": false,
+    "offerText": null,
+    "beforeOffer": 0
+  },
+  "stays": [
+    {
+      "occupancy": "1x2",
+      "roomId": "DBL",
+      "roomName": "Habitación doble",
+      "boardId": "HB",
+      "boardName": "Media pensión",
+      "rateId": "64646464445",
+      "supplements": "323#2;1232#1>",
+      "pax": [],
+      "retailPrice": 1524.12,
+      "netPrice": 1232.32,
+      "offer": true,
+      "offerText": "30% descuento",
+      "onRequest": false,
+      "onRequestText": "",
+      "nonRefundable": true,
+      "availableSupplements": [
+        {
+          "id": "324",
+          "description": "Vista mar",
+          "price": 234.21
         },
-        "net": {
-            "currencyIsoCode": "EUR",
-            "value": 1250.01
-        },
-        "offer": false,
-        "offerText": null,
-        "beforeOffer": null
+        {
+          "id": "546",
+          "description": "Desayuno continental",
+          "price": 456.22
+        }
+      ]
+    }
+  ],
+  "priceBreakdown": [
+    {
+      "description": "Room double Standard",
+      "total": 600
     },
-    "priceBreakdown": [
-        {
-            "description": "Room double Standard",
-            "total": {
-                "currencyIsoCode": "EUR",
-                "value": 600.0
-            }
-        },
-        {
-            "description": "Coupon discount 50%",
-            "total": {
-                "currencyIsoCode": "EUR",
-                "value": -750.16
-            }
-        },
-        {
-            "description": "2 x suplemento 323",
-            "total": {
-                "currencyIsoCode": "EUR",
-                "value": -750.16
-            }
-        },
-        {
-            "description": "Taxes",
-            "total": {
-                "currencyIsoCode": "EUR",
-                "value": 300.32
-            }
-        },
-        {
-            "description": "Supplements ",
-            "total": {
-                "currencyIsoCode": "EUR",
-                "value": 600.32
-            }
-        }
-    ],
-    "cancellationCosts": [
-        {
-            "retail": {
-                "currencyIsoCode": "EUR",
-                "value": 250.32
-            },
-            "commission": null,
-            "net": null,
-            "gmttime": "2018-06-05T12:00:00"
-        },
-        {
-            "retail": {
-                "currencyIsoCode": "EUR",
-                "value": 400.0
-            },
-            "commission": null,
-            "net": null,
-            "gmttime": "2018-07-01T12:00:00"
-        }
-    ],
-    "cancellationFreeDate": null,
-    "remarks": [
-        {
-            "type": "IMPORTANT",
-            "text": "This service must be paid in 24 hors. Otherwise it will be automatically cancelled and you may loose your rooms."
-        },
-        {
-            "type": "WARNING",
-            "text": "You will have to pay 3 euros per pax and night for the Ecotasa local tax in any hotel at Illes Balears."
-        },
-        {
-            "type": "INFO",
-            "text": "Reception closed at night hours."
-        }
-    ],
-    "rateKeys": [
-        {
-            "key": "xxx",
-            "paxPerRoom": 2,
-            "roomName": "DBL STANDART",
-            "requestPaymentData": true,
-            "availableServices": [
-                {
-                    "id": "1",
-                    "description": "suplemento 1",
-                    "retailPrice": {
-                        "currencyIsoCode": "EUR",
-                        "value": 20.0
-                    },
-                    "netPrice": null
-                }
-            ]
-        }
-    ],
-    "paymentLines": [
-        {
-            "paymentMethod": "WEB",
-            "date": "2018-12-01",
-            "amount": {
-                "currencyIsoCode": "EUR",
-                "value": 600.45
-            }
-        },
-        {
-            "paymentMethod": "WEB",
-            "date": "2018-12-15",
-            "amount": {
-                "currencyIsoCode": "EUR",
-                "value": 600.45
-            }
-        },
-        {
-            "paymentMethod": "WEB",
-            "date": "2018-12-01",
-            "amount": {
-                "currencyIsoCode": "EUR",
-                "value": 300.45
-            }
-        }
-    ],
-    "promoCodeMsg": null,
-    "terms": "<span>He leído y acepto los <a href=\"http://google.es\"> terminos y condiciones de uso</a></span > ",
-    "mailingUnwantedText": null
+    {
+      "description": "Coupon discount 50%",
+      "total": -750.16
+    },
+    {
+      "description": "2 x suplemento 323",
+      "total": -750.16
+    },
+    {
+      "description": "Taxes",
+      "total": 300.32
+    },
+    {
+      "description": "Supplements ",
+      "total": 600.32
+    }
+  ],
+  "cancellationCosts": [
+    {
+      "retail": 250.32,
+      "net": null,
+      "gmttime": "2018-06-05T12:00:00"
+    },
+    {
+      "retail": 400,
+      "net": null,
+      "gmttime": "2018-07-01T12:00:00"
+    }
+  ],
+  "cancellationFreeDate": null,
+  "remarks": [
+    {
+      "type": "IMPORTANT",
+      "text": "This service must be paid in 24 hors. Otherwise it will be automatically cancelled and you may loose your rooms."
+    },
+    {
+      "type": "WARNING",
+      "text": "You will have to pay 3 euros per pax and night for the Ecotasa local tax in any hotel at Illes Balears."
+    },
+    {
+      "type": "INFO",
+      "text": "Reception closed at night hours."
+    }
+  ],
+  "paymentLines": [
+    {
+      "paymentMethod": "WEB",
+      "date": "2018-12-01",
+      "amount": {
+        "currencyIsoCode": "EUR",
+        "value": 600.45
+      }
+    },
+    {
+      "paymentMethod": "WEB",
+      "date": "2018-12-15",
+      "amount": {
+        "currencyIsoCode": "EUR",
+        "value": 600.45
+      }
+    },
+    {
+      "paymentMethod": "WEB",
+      "date": "2018-12-01",
+      "amount": {
+        "currencyIsoCode": "EUR",
+        "value": 300.45
+      }
+    }
+  ],
+  "promoCodeMsg": null,
+  "terms": "<span>He leído y acepto los <a href=\"http://google.es\"> terminos y condiciones de uso</a></span > ",
+  "mailingUnwantedText": null
 }
-
 
 ```
 
@@ -471,6 +455,7 @@ You will be able to use the booking id or the file id to later cancel the bookin
 
 Sample request:
 
+```
 curl --location --request PUT 'https://test.easytravelapi.com/rest/hereyourauthtoken/hotel/booking' \
 --header 'Content-Type: application/json' \
 --data-raw '{
@@ -480,7 +465,7 @@ curl --location --request PUT 'https://test.easytravelapi.com/rest/hereyourautht
     "checkout": 20200107,
     "stays": [
         {
-            "occupancies": "1x2-11",
+            "occupancy": "1x2-11",
             "roomId": "DBL",
             "boardId": "HB",
             "rateId": "465646464",
@@ -510,6 +495,7 @@ curl --location --request PUT 'https://test.easytravelapi.com/rest/hereyourautht
     "captchaToken": "",
     "mailingUnwanted": false
 }'
+```
 
 Response:
 
