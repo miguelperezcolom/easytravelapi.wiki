@@ -295,6 +295,7 @@ Sample request:
 
 POST:  
 
+```
 curl --location --request POST 'https://test.easytravelapi.com/rest/hereyourauthtoken/hotel/pricedetails' --header 'Content-Type: application/json' --data '{
     "language": "es",
     "hotelId": "hot-23",
@@ -311,6 +312,7 @@ curl --location --request POST 'https://test.easytravelapi.com/rest/hereyourauth
     ],
     "promoCode": "PROMO64654"
 }'
+```
 
 Sample response:
 
