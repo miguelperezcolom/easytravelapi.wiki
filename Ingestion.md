@@ -1,6 +1,6 @@
-The ingestion service is intended for ingesting bookings. At the moment the only type of booking available are transfer bookings, though it will be extended to cover all of the other services (hotel, excursion, ticket, ...)
+The ingestion service is intended for ingesting bookings. The only type of booking which is available at the moment are transfer bookings, though it will be extended to cover all of the other services (hotel, excursion, ticket, ...)
 
-It's a quite starightforward method.
+It's a quite straightforward method.
 
 Just send a list of bookings and they will be ingested by your partner, exactly the same as if they were sent by email.
 
