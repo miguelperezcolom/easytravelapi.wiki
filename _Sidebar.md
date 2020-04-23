@@ -7,5 +7,6 @@
   - [Transfer](Transfer-booking-process)
   - [Activity](Activity-booking-process)
   - [Channel Manager](Channel-manager-operation)
+  - [Ingestion](Ingestion)
 - [How to serve the API](Serve-the-API)
 - [How to consume the API](Consume-the-API)
