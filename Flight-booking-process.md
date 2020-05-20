@@ -8,17 +8,17 @@ This is the use case diagram for the flight booking process:
 
 And this is the sequence diagram for the flight booking process:
 
-![sequence diagram for the transfer booking process](https://github.com/miguelperezcolom/easytravelapi/raw/master/doc/images/sequence001.png)
+![sequence diagram for the flight booking process](https://github.com/miguelperezcolom/easytravelapi/raw/master/doc/images/sequence001.png)
 
 
 
 # Step 1
 
-First you ask for available transfers by calling the ``/transfer/getavailable`` method. This method will return a list of available transfers according to your request (origin and destination, dates and occupation).
+First you ask for available flights by calling the ``/flight/available`` method. This method will return a list of available flights according to your request (origin and destination, dates and occupation).
 
 For each price you will get a ``key``.
 
-The ``key`` identifies that price (transfer type and vehicle) and you will use it in the following steps.
+The ``key`` identifies that price (flight and category) and you will use it in the following steps.
 
 
 Once you have chosen a price and got your key you will go to step 2.
@@ -408,9 +408,9 @@ Response:
 
 # Step 3
 
-In order to confirm the booking you will call the ``/transfer/booking`` method and you will pass the price ``key`` that we got at the availability step and that we have already used to get the extra info and some more parameters like the lead name and client comments for the carrier.
+In order to confirm the booking you will call the ``/flight/booking`` method and you will pass the price ``key`` that we got at the availability step and that we have already used to get the extra info and some more parameters like the lead name and client comments for the carrier.
 
-The ``/transfer/booking`` method will return a booking id.
+The ``/flight/booking`` method will return a booking id.
 
 You will be able to use the booking id to later cancel the booking if needed.
 
@@ -419,7 +419,7 @@ Sample request:
 
 ```
 
-curl --request PUT 'https://test.easytravelapi.com/rest/hereyourtoken/transfer/booking' \
+curl --request PUT 'https://test.easytravelapi.com/rest/hereyourtoken/flight/booking' \
 --header 'Content-Type: application/json' \
 --data '{
     "key": "egfoerf8etrf834b34f6",
