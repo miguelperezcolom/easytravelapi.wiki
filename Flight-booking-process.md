@@ -306,7 +306,7 @@ Response:
 
 In step 2 you will get extra info for that price.
 
-Bu calling the ``/transfer/pricedetails`` method and passing the key as parameter you will get the cancellations costs and some remarks.
+Bu calling the ``/flight/pricedetails/departurekey/returnkey`` method you will get the cancellations costs and some remarks.
 
 
 Now that you know the cancellation costs you can go to step 3 and confirm the booking.
