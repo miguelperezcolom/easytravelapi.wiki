@@ -26,146 +26,276 @@ Once you have chosen a price and got your key you will go to step 2.
 
 Sample request:
 
-GET http://test.easytravelapi.com/rest/yourauthtoken/flight/available?from=tp-1234&to=tp-1114&pax=3&ages=5&bikes=1&incomingdate=20180601&outgoingdate=20180615
+GET https://test.easytravelapi.com/rest/yourauthtoken/flight/available?from=PMI&to=MAD&adults=1&children=0&infants=0&departuredate=20180601&returndate=20180615
 
 Response:
 
 ```json
 
 {
-  "statusCode": 200,
-  "msg": "3 transfers found. It consumed 24 ms in the server.",
-  "systemTime": "2020-03-27T08:09:25.472056",
-  "labels": [
-    {
-      "id": "1",
-      "name": "costa"
-    }
-  ],
-  "minPrice": 1,
-  "maxPrice": 1000,
-  "availableTransfers": [
-    {
-      "key": "iwgfwe7t23ygdfywenuqlwefhwe",
-      "type": "SHUTTLE",
-      "vehicle": "Shuttle bus",
-      "description": "Shuttle transfer from PMI airport",
-      "image": "https://www.oregonexpressshuttle.com/wp-content/uploads/2017/05/DSC_4191.jpg",
-      "total": {
-        "currencyIsoCode": "EUR",
-        "retail": 8,
-        "net": 6.8,
-        "offer": true,
-        "offerText": "Special 30% off",
-        "beforeOffer": 58
+   "statusCode":200,
+   "msg":"3 flights found. It consumed 24 ms in the server.",
+   "systemTime":"2020-05-20T19:45:03.908439",
+   "departureBestPrices":[
+      {
+         "date":"Sat 20",
+         "price":30.89,
+         "current":false
       },
-      "offer": false,
-      "offerText": null,
-      "onRequest": false,
-      "onRequestText": null,
-      "nonRefundable": false
-    },
-    {
-      "key": "iwgfwe7t23ygdfywenuqlwefhwe",
-      "type": "SHUTTLE",
-      "vehicle": "Shuttle bus",
-      "description": "Shuttle transfer from Palma port",
-      "image": "https://www.oregonexpressshuttle.com/wp-content/uploads/2017/05/DSC_4191.jpg",
-      "total": {
-        "currencyIsoCode": "EUR",
-        "retail": 1,
-        "net": 0.85,
-        "offer": false,
-        "offerText": null,
-        "beforeOffer": 0
+      {
+         "date":"Sun 21",
+         "price":40.89,
+         "current":false
       },
-      "offer": false,
-      "offerText": null,
-      "onRequest": false,
-      "onRequestText": null,
-      "nonRefundable": false
-    },
-    {
-      "key": "iwgfwe7t23ygdfywenuqlweedewfhwe",
-      "type": "PRIVATE",
-      "vehicle": "TAXI 1-4",
-      "description": "Private taxi from PMI airport",
-      "image": "https://www.aeropuertomadrid-barajas.com/images/madrid-taxi.jpg",
-      "total": {
-        "currencyIsoCode": "EUR",
-        "retail": 3,
-        "net": 2.55,
-        "offer": false,
-        "offerText": null,
-        "beforeOffer": 0
+      {
+         "date":"Mon 22",
+         "price":50.01,
+         "current":false
       },
-      "offer": false,
-      "offerText": null,
-      "onRequest": false,
-      "onRequestText": null,
-      "nonRefundable": false
-    },
-    {
-      "key": "iwgfwe7t23ygdfywenuqlweedewfhwe",
-      "type": "PRIVATE",
-      "vehicle": "TAXI 1-4",
-      "description": "Private taxi from Palma port",
-      "image": "https://www.aeropuertomadrid-barajas.com/images/madrid-taxi.jpg",
-      "total": {
-        "currencyIsoCode": "EUR",
-        "retail": 6,
-        "net": 5.1,
-        "offer": false,
-        "offerText": null,
-        "beforeOffer": 0
+      {
+         "date":"Tue 23",
+         "price":20.66,
+         "current":false
       },
-      "offer": false,
-      "offerText": null,
-      "onRequest": false,
-      "onRequestText": null,
-      "nonRefundable": false
-    },
-    {
-      "key": "egfoerf8etrf834b34f6",
-      "type": "LUXURY",
-      "vehicle": "MB1-4",
-      "description": "Mercedes Benz limousine w/chofer from PMI airport",
-      "image": "https://caranddriver.ru/wp-content/uploads/2017/03/Mercedes-Benz-V-Class-0-800x445.jpg",
-      "total": {
-        "currencyIsoCode": "EUR",
-        "retail": 3,
-        "net": 2.55,
-        "offer": false,
-        "offerText": null,
-        "beforeOffer": 0
+      {
+         "date":"Wed 24",
+         "price":30.89,
+         "current":true
       },
-      "offer": false,
-      "offerText": null,
-      "onRequest": false,
-      "onRequestText": null,
-      "nonRefundable": false
-    },
-    {
-      "key": "egfoerf8etrf834b34f6",
-      "type": "LUXURY",
-      "vehicle": "MB1-4",
-      "description": "Mercedes Benz limousine w/chofer from Palma port",
-      "image": "https://caranddriver.ru/wp-content/uploads/2017/03/Mercedes-Benz-V-Class-0-800x445.jpg",
-      "total": {
-        "currencyIsoCode": "EUR",
-        "retail": 8,
-        "net": 6.8,
-        "offer": false,
-        "offerText": null,
-        "beforeOffer": 0
+      {
+         "date":"Thu 25",
+         "price":60.98,
+         "current":false
       },
-      "offer": false,
-      "offerText": null,
-      "onRequest": false,
-      "onRequestText": null,
-      "nonRefundable": false
-    }
-  ]
+      {
+         "date":"Fri 26",
+         "price":70.1,
+         "current":false
+      },
+      {
+         "date":"Sat 27",
+         "price":60.14,
+         "current":false
+      },
+      {
+         "date":"Sun 28",
+         "price":30.89,
+         "current":false
+      }
+   ],
+   "departureFlights":[
+      {
+         "company":"IB",
+         "departureDate":"",
+         "departureTime":"07:15",
+         "arrivalDate":"",
+         "arrivalTime":"08:30",
+         "duration":"01:15",
+         "operatedBy":"Iberia",
+         "economyPrice":31.48,
+         "businessPrice":60.15,
+         "segments":[
+            {
+               "originId":"PMI",
+               "originDescription":"Palma de Mallorca (PMI) - Spain",
+               "destinationId":"MAD",
+               "destinationDescription":"Madrid (MAD) - Spain",
+               "company":"IB",
+               "flightNumber":"IB4567",
+               "airplane":"Airbus-A320",
+               "departureDate":"Dom. 23 Diciembre",
+               "departureTime":"07:15",
+               "arrivalDate":"Dom. 23 Diciembre",
+               "arrivalTime":"08:30",
+               "duration":"01:15"
+            }
+         ]
+      },
+      {
+         "company":"IB",
+         "departureDate":"",
+         "departureTime":"09:15",
+         "arrivalDate":"",
+         "arrivalTime":"10:30",
+         "duration":"01:15",
+         "operatedBy":"Iberia",
+         "economyPrice":31.48,
+         "businessPrice":60.15,
+         "segments":[
+            {
+               "originId":"PMI",
+               "originDescription":"Palma de Mallorca (PMI) - Spain",
+               "destinationId":"MAD",
+               "destinationDescription":"Madrid (MAD) - Spain",
+               "company":"IB",
+               "flightNumber":"IB4568",
+               "airplane":"Airbus-A320",
+               "departureDate":"Dom. 23 Diciembre",
+               "departureTime":"09:15",
+               "arrivalDate":"Dom. 23 Diciembre",
+               "arrivalTime":"10:30",
+               "duration":"01:15"
+            }
+         ]
+      },
+      {
+         "company":"IB",
+         "departureDate":"",
+         "departureTime":"17:15",
+         "arrivalDate":"",
+         "arrivalTime":"18:30",
+         "duration":"01:15",
+         "operatedBy":"Iberia",
+         "economyPrice":31.48,
+         "businessPrice":60.15,
+         "segments":[
+            {
+               "originId":"PMI",
+               "originDescription":"Palma de Mallorca (PMI) - Spain",
+               "destinationId":"MAD",
+               "destinationDescription":"Madrid (MAD) - Spain",
+               "company":"IB",
+               "flightNumber":"IB4567",
+               "airplane":"Airbus-A320",
+               "departureDate":"Dom. 23 Diciembre",
+               "departureTime":"17:15",
+               "arrivalDate":"Dom. 23 Diciembre",
+               "arrivalTime":"18:30",
+               "duration":"01:15"
+            }
+         ]
+      }
+   ],
+   "returnBestPrices":[
+      {
+         "date":"Sat 20",
+         "price":30.89,
+         "current":false
+      },
+      {
+         "date":"Sun 21",
+         "price":40.89,
+         "current":false
+      },
+      {
+         "date":"Mon 22",
+         "price":50.01,
+         "current":false
+      },
+      {
+         "date":"Tue 23",
+         "price":20.66,
+         "current":false
+      },
+      {
+         "date":"Wed 24",
+         "price":30.89,
+         "current":true
+      },
+      {
+         "date":"Thu 25",
+         "price":60.98,
+         "current":false
+      },
+      {
+         "date":"Fri 26",
+         "price":70.1,
+         "current":false
+      },
+      {
+         "date":"Sat 27",
+         "price":60.14,
+         "current":false
+      },
+      {
+         "date":"Sun 28",
+         "price":30.89,
+         "current":false
+      }
+   ],
+   "returnFlights":[
+      {
+         "company":"IB",
+         "departureDate":"",
+         "departureTime":"07:15",
+         "arrivalDate":"",
+         "arrivalTime":"08:30",
+         "duration":"01:15",
+         "operatedBy":"Iberia",
+         "economyPrice":31.48,
+         "businessPrice":60.15,
+         "segments":[
+            {
+               "originId":"PMI",
+               "originDescription":"Palma de Mallorca (PMI) - Spain",
+               "destinationId":"MAD",
+               "destinationDescription":"Madrid (MAD) - Spain",
+               "company":"IB",
+               "flightNumber":"IB4567",
+               "airplane":"Airbus-A320",
+               "departureDate":"Dom. 23 Diciembre",
+               "departureTime":"07:15",
+               "arrivalDate":"Dom. 23 Diciembre",
+               "arrivalTime":"08:30",
+               "duration":"01:15"
+            }
+         ]
+      },
+      {
+         "company":"IB",
+         "departureDate":"",
+         "departureTime":"09:15",
+         "arrivalDate":"",
+         "arrivalTime":"10:30",
+         "duration":"01:15",
+         "operatedBy":"Iberia",
+         "economyPrice":31.48,
+         "businessPrice":60.15,
+         "segments":[
+            {
+               "originId":"PMI",
+               "originDescription":"Palma de Mallorca (PMI) - Spain",
+               "destinationId":"MAD",
+               "destinationDescription":"Madrid (MAD) - Spain",
+               "company":"IB",
+               "flightNumber":"IB4568",
+               "airplane":"Airbus-A320",
+               "departureDate":"Dom. 23 Diciembre",
+               "departureTime":"09:15",
+               "arrivalDate":"Dom. 23 Diciembre",
+               "arrivalTime":"10:30",
+               "duration":"01:15"
+            }
+         ]
+      },
+      {
+         "company":"IB",
+         "departureDate":"",
+         "departureTime":"17:15",
+         "arrivalDate":"",
+         "arrivalTime":"18:30",
+         "duration":"01:15",
+         "operatedBy":"Iberia",
+         "economyPrice":31.48,
+         "businessPrice":60.15,
+         "segments":[
+            {
+               "originId":"PMI",
+               "originDescription":"Palma de Mallorca (PMI) - Spain",
+               "destinationId":"MAD",
+               "destinationDescription":"Madrid (MAD) - Spain",
+               "company":"IB",
+               "flightNumber":"IB4567",
+               "airplane":"Airbus-A320",
+               "departureDate":"Dom. 23 Diciembre",
+               "departureTime":"17:15",
+               "arrivalDate":"Dom. 23 Diciembre",
+               "arrivalTime":"18:30",
+               "duration":"01:15"
+            }
+         ]
+      }
+   ]
 }
 
 
