@@ -314,7 +314,7 @@ Now that you know the cancellation costs you can go to step 3 and confirm the bo
 
 Sample request:
 
-GET https://test.easytravelapi.com/rest/yourauthtoken/transfer/pricedetails/wfwe98fwe8f7h2332eriobigdsdfc?language=es&promoCode=PROMO6262
+GET https://test.easytravelapi.com/rest/yourauthtoken/flight/pricedetails/wfwe98fwe8f7h2332eriobigdsdfc/wfwe98fwe8f7h2332eriobigdsdfc?language=es&promoCode=PROMO6262
 
 Response:
 
