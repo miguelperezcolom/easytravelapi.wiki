@@ -4,6 +4,7 @@
 - Services
   - [Commons](Common-tasks)
   - [Hotel](Hotel-booking-process)
+  - [Flight](Flight-booking-process)
   - [Transfer](Transfer-booking-process)
   - [Activity](Activity-booking-process)
   - [Channel Manager](Channel-manager-operation)
