@@ -85,11 +85,15 @@ At the moment you will find services for the following services:
 
 - hotel booking
 
+- flight booking
+
 - transfer booking
 
 - activity booking
 
 - channel manager
+
+- booking ingestion
 
 
 
