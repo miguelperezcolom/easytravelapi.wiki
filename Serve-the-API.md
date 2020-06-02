@@ -4,7 +4,7 @@ Here we will provide the guidelines to build a server which will implement the e
 
 # Use Swagger
 
-You can visit the easy travel api specification at https://app.swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.1.9  and choose the option to download the server side code in your preferred technology.
+You can visit the easy travel api specification at https://app.swaggerhub.com/apis/miguelperezcolom/easytravelapi and choose the option to download the server side code in your preferred technology.
 
 The resultant zip contains the code and instructions explaining how to use it.
 
