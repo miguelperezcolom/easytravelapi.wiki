@@ -57,7 +57,7 @@ I think it is functionally correct and complete, though I think some slight chan
 # Available resources
 
 
-The specification (the REST version of it) is available at [https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.1.19](https://swaggerhub.com/apis/miguelperezcolom/easytravelapi/0.1.19).
+The specification (the REST version of it) is available at [https://swaggerhub.com/apis/miguelperezcolom/easytravelapi](https://swaggerhub.com/apis/miguelperezcolom/easytravelapi).
 
 
 You can get the yaml file at [http://test.easytravelapi.com/rest/swagger.yaml](http://test.easytravelapi.com/rest/swagger.yaml).
