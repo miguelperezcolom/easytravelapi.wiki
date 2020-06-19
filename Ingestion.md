@@ -1,4 +1,6 @@
-The ingestion service is intended for ingesting bookings. The only type of booking which is available at the moment are transfer and hotel bookings, though it will be extended to cover all of the other services (excursion, ticket, ...)
+The ingestion service is intended for ingesting bookings. The only type of booking which is available at the moment are transfer and hotel bookings, though it will be extended to cover all of the other services (excursion, ticket, ...).
+
+It works like if you were reading and parsing bookings from an excel or csv, and send the parsed lines to the system. It is responsability of the receiving system to map anything and validate the content, so it should eat whatever you sent and react in whatever way.
 
 ## Transfer
 It's a quite straightforward method.
