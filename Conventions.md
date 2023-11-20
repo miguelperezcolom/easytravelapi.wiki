@@ -19,7 +19,7 @@ When we need to include timezone info (e.g. to inform cancellation costs) we use
 The format is YYYYMMDDTHH:mm:ss+hh:mm, so 2017-09-11T17:32:08+02:00 means 2017, September 11th, at 17:32:08 in Spanish time (UTC + 02:00).
 
 
-# Prices
+# Prices in the responses
 
 You will usually see 3 prices together: retail, net and commission.
 
